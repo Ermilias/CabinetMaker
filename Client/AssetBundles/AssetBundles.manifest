@@ -1,0 +1,8 @@
+ManifestFileVersion: 0
+UnityVersion: 2023.2.13f1
+CRC: 1891420907
+AssetBundleManifest:
+  AssetBundleInfos:
+    Info_0:
+      Name: sorcerermod
+      Dependencies: {}

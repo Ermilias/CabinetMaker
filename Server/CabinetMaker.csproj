@@ -1,0 +1,44 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+
+    <!-- Folder that contains Eco.exe -->
+    <EcoRoot>C:\Program Files (x86)\Steam\steamapps\common\Eco</EcoRoot>
+
+    <OutDir>bin\$(Configuration)\net8.0\</OutDir>
+    <!-- Must match your DLL name AND the mod folder name -->
+    <AssemblyName>SorcererMod</AssemblyName>
+
+    <!-- Optional: shorten NuGet cache if you hit long path issues -->
+    <!-- <RestorePackagesPath>C:\nuget</RestorePackagesPath> -->
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- "*" (stable) won't work; use the current pre-release -->
+    <PackageReference Include="Eco.ReferenceAssemblies" Version="0.11.1.13-beta-release-887" />
+  </ItemGroup>
+
+  <!-- Include all icons from your project -->
+  <ItemGroup>
+    <IconFiles Include="Assets\Icons\**\*.*" />
+  </ItemGroup>
+
+  <!-- ===== SERVER: DLL + icons + manifest ===== -->
+  <Target Name="PostBuild_Server" AfterTargets="Build">
+    <!-- Ensure folders -->
+    <MakeDir Directories="$(EcoRoot)\Eco_Data\Server\Mods\UserCode\$(AssemblyName)" />
+
+    <!-- Copy DLL (and PDB for easier debugging) -->
+    <Copy SourceFiles="$(OutDir)$(AssemblyName).dll"
+          DestinationFolder="$(EcoRoot)\Eco_Data\Server\Mods\UserCode\$(AssemblyName)\"
+          OverwriteReadOnlyFiles="true" SkipUnchangedFiles="false" />
+    <Copy SourceFiles="$(OutDir)$(AssemblyName).pdb"
+          DestinationFolder="$(EcoRoot)\Eco_Data\Server\Mods\UserCode\$(AssemblyName)\"
+          OverwriteReadOnlyFiles="true" SkipUnchangedFiles="false"
+          Condition="Exists('$(OutDir)$(AssemblyName).pdb')" />
+
+  </Target>
+</Project>
+

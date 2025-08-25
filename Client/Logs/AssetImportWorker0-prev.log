@@ -1,0 +1,2140 @@
+Using pre-set license
+Built from '2023.2/staging' branch; Version is '2023.2.13f1 (70197a359f36) revision 7346554'; Using compiler version '193431935'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26100) 64bit Professional' Language: 'en' Physical Memory: 65295 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 1
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\2023.2.13f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker0
+-projectPath
+C:/01-dev/EcoMod/DarkwoodPlanks
+-logFile
+Logs/AssetImportWorker0.log
+-srvPort
+50289
+-job-worker-count
+11
+-background-job-worker-count
+8
+-asset-garbage-collectors
+1
+Successfully changed project path to: C:/01-dev/EcoMod/DarkwoodPlanks
+C:/01-dev/EcoMod/DarkwoodPlanks
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [34684] Host "[IP] 10.5.0.2 [Port] 0 [Flags] 2 [Guid] 712944969 [EditorId] 712944969 [Version] 1048832 [Id] WindowsEditor(7,Navaria-PC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined multi-casting on [225.0.0.222:54997]...
+Player connection [34684] Host "[IP] 10.5.0.2 [Port] 0 [Flags] 2 [Guid] 712944969 [EditorId] 712944969 [Version] 1048832 [Id] WindowsEditor(7,Navaria-PC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 11
+[Physics::Module] Initialized MultithreadedJobDispatcher with 11 workers.
+Library Redirect Path: Library/
+Refreshing native plugins compatible for Editor in 1.48 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 2023.2.13f1 (70197a359f36)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/2023.2.13f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/01-dev/EcoMod/DarkwoodPlanks/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 4080 (ID=0x2704)
+    Vendor:   NVIDIA
+    VRAM:     16050 MB
+    Driver:   32.0.15.6094
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/2023.2.13f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/2023.2.13f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/2023.2.13f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56328
+Begin MonoManager ReloadAssembly
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/2023.2.13f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.001633 seconds.
+- Loaded All Assemblies, in  0.241 seconds
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+- Finished resetting the current domain, in  0.193 seconds
+Domain Reload Profiling: 433ms
+	BeginReloadAssembly (82ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (0ms)
+	RebuildCommonClasses (23ms)
+	RebuildNativeTypeToScriptingClass (8ms)
+	initialDomainReloadingComplete (30ms)
+	LoadAllAssembliesAndSetupDomain (97ms)
+		LoadAssemblies (80ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (96ms)
+			TypeCache.Refresh (95ms)
+				TypeCache.ScanAssembly (86ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (0ms)
+	FinalizeReload (193ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (157ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (6ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (3ms)
+			ProcessInitializeOnLoadAttributes (117ms)
+			ProcessInitializeOnLoadMethodAttributes (28ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+Begin MonoManager ReloadAssembly
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+Symbol file LoadedFromMemory doesn't match image C:\01-dev\EcoMod\DarkwoodPlanks\Library\PackageCache\com.unity.visualscripting@1.8.0\Editor\VisualScripting.Core\Dependencies\YamlDotNet\Unity.VisualScripting.YamlDotNet.dll
+Symbol file LoadedFromMemory doesn't match image C:\01-dev\EcoMod\DarkwoodPlanks\Library\PackageCache\com.unity.visualscripting@1.8.0\Editor\VisualScripting.Core\Dependencies\DotNetZip\Unity.VisualScripting.IonicZip.dll
+Symbol file LoadedFromMemory is not a mono symbol file
+- Loaded All Assemblies, in  0.679 seconds
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+Refreshing native plugins compatible for Editor in 0.90 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+TypeManager.Initialize took: 169ms
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.705 seconds
+Domain Reload Profiling: 1380ms
+	BeginReloadAssembly (208ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (3ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (20ms)
+	RebuildCommonClasses (22ms)
+	RebuildNativeTypeToScriptingClass (8ms)
+	initialDomainReloadingComplete (31ms)
+	LoadAllAssembliesAndSetupDomain (407ms)
+		LoadAssemblies (276ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (196ms)
+			TypeCache.Refresh (166ms)
+				TypeCache.ScanAssembly (154ms)
+			BuildScriptInfoCaches (24ms)
+			ResolveRequiredComponents (4ms)
+	FinalizeReload (705ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (586ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (2ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (40ms)
+			ProcessInitializeOnLoadAttributes (463ms)
+			ProcessInitializeOnLoadMethodAttributes (74ms)
+			AfterProcessingInitializeOnLoad (3ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (6ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Refreshing native plugins compatible for Editor in 0.89 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 19 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 5924 unused Assets / (1.9 MB). Loaded Objects now: 6439.
+Memory consumption went from 226.8 MB to 224.9 MB.
+Total: 4.998000 ms (FindLiveObjects: 0.340100 ms CreateObjectMapping: 0.187700 ms MarkObjects: 3.449800 ms  DeleteObjects: 1.019600 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 289.601662 seconds.
+  path: Assets/Materials/DarkplanksMaterial.mat
+  artifactKey: Guid(09d6f6fab58989a48b1e0f79d7f4a45e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/DarkplanksMaterial.mat using Guid(09d6f6fab58989a48b1e0f79d7f4a45e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'bbb36b5a0cfc93b7f00f3e1170c7a019') in 0.0957898 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 7.877846 seconds.
+  path: Assets/Materials/DarkPlanksMaterial.mat
+  artifactKey: Guid(09d6f6fab58989a48b1e0f79d7f4a45e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/DarkPlanksMaterial.mat using Guid(09d6f6fab58989a48b1e0f79d7f4a45e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd78b803f2b529b3ab1610d7ebdb5501e') in 0.0220699 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 297.661130 seconds.
+  path: Assets/Prefabs/DarkPlanks.prefab
+  artifactKey: Guid(8a049fb80205f87499617a067c89f474) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/DarkPlanks.prefab using Guid(8a049fb80205f87499617a067c89f474) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f4bcd01844036dbb766c0c6a34440f9b') in 0.0318995 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 1292.906373 seconds.
+  path: Assets/Builders/DarkPlanks.asset
+  artifactKey: Guid(3475a7409ebb56943bca1f7a38735051) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanks.asset using Guid(3475a7409ebb56943bca1f7a38735051) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7d85f7f5fa871a684d38261441005cf2') in 0.0030975 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 182.431328 seconds.
+  path: Assets/Builders/DarkPlanks.asset
+  artifactKey: Guid(3475a7409ebb56943bca1f7a38735051) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanks.asset using Guid(3475a7409ebb56943bca1f7a38735051) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '76d0cd51c01265a7cd4f00c7b52e2048') in 0.0021478 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 15387.366924 seconds.
+  path: Assets/Scenes/DarkPlanksScene.unity
+  artifactKey: Guid(9fc0d4010bbf28b4594072e72b8655ab) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/DarkPlanksScene.unity using Guid(9fc0d4010bbf28b4594072e72b8655ab) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'af822b9933a211d519541af89070a153') in 0.0011492 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 1296.587486 seconds.
+  path: Assets/Scenes/Icon_DarkPlanks.unity
+  artifactKey: Guid(7cad1b8be8a234641a7c8e258492e9af) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Icon_DarkPlanks.unity using Guid(7cad1b8be8a234641a7c8e258492e9af) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2690e4c9a40f9c89608414743bff3194') in 0.0007394 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Prepare
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+Begin MonoManager ReloadAssembly
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+Symbol file LoadedFromMemory doesn't match image C:\01-dev\EcoMod\DarkwoodPlanks\Library\PackageCache\com.unity.visualscripting@1.8.0\Editor\VisualScripting.Core\Dependencies\YamlDotNet\Unity.VisualScripting.YamlDotNet.dll
+Symbol file LoadedFromMemory doesn't match image C:\01-dev\EcoMod\DarkwoodPlanks\Library\PackageCache\com.unity.visualscripting@1.8.0\Editor\VisualScripting.Core\Dependencies\DotNetZip\Unity.VisualScripting.IonicZip.dll
+Symbol file LoadedFromMemory is not a mono symbol file
+- Loaded All Assemblies, in  0.636 seconds
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+Refreshing native plugins compatible for Editor in 1.98 ms, found 8 plugins.
+Native extension for WindowsStandalone target not found
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+TypeManager.Initialize took: 144ms
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.634 seconds
+Domain Reload Profiling: 1269ms
+	BeginReloadAssembly (196ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (4ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (75ms)
+	RebuildCommonClasses (27ms)
+	RebuildNativeTypeToScriptingClass (11ms)
+	initialDomainReloadingComplete (28ms)
+	LoadAllAssembliesAndSetupDomain (373ms)
+		LoadAssemblies (311ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (142ms)
+			TypeCache.Refresh (10ms)
+				TypeCache.ScanAssembly (2ms)
+			BuildScriptInfoCaches (125ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (634ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (507ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (2ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (46ms)
+			ProcessInitializeOnLoadAttributes (383ms)
+			ProcessInitializeOnLoadMethodAttributes (69ms)
+			AfterProcessingInitializeOnLoad (3ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (6ms)
+Refreshing native plugins compatible for Editor in 1.43 ms, found 8 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 8 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6079 unused Assets / (2.5 MB). Loaded Objects now: 6621.
+Memory consumption went from 229.6 MB to 227.1 MB.
+Total: 5.676100 ms (FindLiveObjects: 0.416600 ms CreateObjectMapping: 0.235000 ms MarkObjects: 3.759100 ms  DeleteObjects: 1.264500 ms)
+
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 0 unused Assets / (4.3 MB). Loaded Objects now: 6621.
+Memory consumption went from 227.0 MB to 222.8 MB.
+Total: 3.870300 ms (FindLiveObjects: 0.212400 ms CreateObjectMapping: 0.077800 ms MarkObjects: 3.227600 ms  DeleteObjects: 0.351800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+Begin MonoManager ReloadAssembly
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+Symbol file LoadedFromMemory doesn't match image C:\01-dev\EcoMod\DarkwoodPlanks\Library\PackageCache\com.unity.visualscripting@1.8.0\Editor\VisualScripting.Core\Dependencies\YamlDotNet\Unity.VisualScripting.YamlDotNet.dll
+Symbol file LoadedFromMemory doesn't match image C:\01-dev\EcoMod\DarkwoodPlanks\Library\PackageCache\com.unity.visualscripting@1.8.0\Editor\VisualScripting.Core\Dependencies\DotNetZip\Unity.VisualScripting.IonicZip.dll
+Symbol file LoadedFromMemory is not a mono symbol file
+- Loaded All Assemblies, in  0.562 seconds
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+Refreshing native plugins compatible for Editor in 1.37 ms, found 8 plugins.
+Native extension for WindowsStandalone target not found
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+TypeManager.Initialize took: 160ms
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.649 seconds
+Domain Reload Profiling: 1210ms
+	BeginReloadAssembly (146ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (3ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (49ms)
+	RebuildCommonClasses (22ms)
+	RebuildNativeTypeToScriptingClass (8ms)
+	initialDomainReloadingComplete (36ms)
+	LoadAllAssembliesAndSetupDomain (348ms)
+		LoadAssemblies (272ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (140ms)
+			TypeCache.Refresh (6ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (125ms)
+			ResolveRequiredComponents (4ms)
+	FinalizeReload (649ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (531ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (2ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (42ms)
+			ProcessInitializeOnLoadAttributes (411ms)
+			ProcessInitializeOnLoadMethodAttributes (71ms)
+			AfterProcessingInitializeOnLoad (3ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (6ms)
+Refreshing native plugins compatible for Editor in 1.50 ms, found 8 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 8 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6078 unused Assets / (2.4 MB). Loaded Objects now: 6621.
+Memory consumption went from 233.4 MB to 231.0 MB.
+Total: 5.857700 ms (FindLiveObjects: 0.357100 ms CreateObjectMapping: 0.204800 ms MarkObjects: 4.013800 ms  DeleteObjects: 1.281200 ms)
+
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 0 unused Assets / (4.3 MB). Loaded Objects now: 6621.
+Memory consumption went from 231.0 MB to 226.7 MB.
+Total: 4.248100 ms (FindLiveObjects: 0.212000 ms CreateObjectMapping: 0.079900 ms MarkObjects: 3.585900 ms  DeleteObjects: 0.369500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 1.51 ms, found 8 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 8 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 8 unused Assets / (288.2 KB). Loaded Objects now: 6621.
+Memory consumption went from 229.2 MB to 228.9 MB.
+Total: 3.942400 ms (FindLiveObjects: 0.197000 ms CreateObjectMapping: 0.084800 ms MarkObjects: 3.521800 ms  DeleteObjects: 0.138200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+Begin MonoManager ReloadAssembly
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+Symbol file LoadedFromMemory doesn't match image C:\01-dev\EcoMod\DarkwoodPlanks\Library\PackageCache\com.unity.visualscripting@1.8.0\Editor\VisualScripting.Core\Dependencies\YamlDotNet\Unity.VisualScripting.YamlDotNet.dll
+Symbol file LoadedFromMemory doesn't match image C:\01-dev\EcoMod\DarkwoodPlanks\Library\PackageCache\com.unity.visualscripting@1.8.0\Editor\VisualScripting.Core\Dependencies\DotNetZip\Unity.VisualScripting.IonicZip.dll
+Symbol file LoadedFromMemory is not a mono symbol file
+- Loaded All Assemblies, in  0.551 seconds
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+Refreshing native plugins compatible for Editor in 1.66 ms, found 8 plugins.
+Native extension for WindowsStandalone target not found
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+TypeManager.Initialize took: 164ms
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.665 seconds
+Domain Reload Profiling: 1215ms
+	BeginReloadAssembly (148ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (3ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (47ms)
+	RebuildCommonClasses (22ms)
+	RebuildNativeTypeToScriptingClass (8ms)
+	initialDomainReloadingComplete (25ms)
+	LoadAllAssembliesAndSetupDomain (346ms)
+		LoadAssemblies (277ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (136ms)
+			TypeCache.Refresh (6ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (122ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (666ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (539ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (1ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (43ms)
+			ProcessInitializeOnLoadAttributes (415ms)
+			ProcessInitializeOnLoadMethodAttributes (73ms)
+			AfterProcessingInitializeOnLoad (3ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (5ms)
+Refreshing native plugins compatible for Editor in 1.90 ms, found 8 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 8 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6078 unused Assets / (2.6 MB). Loaded Objects now: 6621.
+Memory consumption went from 235.4 MB to 232.7 MB.
+Total: 5.861000 ms (FindLiveObjects: 0.327100 ms CreateObjectMapping: 0.258800 ms MarkObjects: 3.435400 ms  DeleteObjects: 1.838800 ms)
+
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 0 unused Assets / (4.1 MB). Loaded Objects now: 6621.
+Memory consumption went from 232.7 MB to 228.6 MB.
+Total: 4.049700 ms (FindLiveObjects: 0.241600 ms CreateObjectMapping: 0.085500 ms MarkObjects: 3.391800 ms  DeleteObjects: 0.330200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+Begin MonoManager ReloadAssembly
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+Symbol file LoadedFromMemory doesn't match image C:\01-dev\EcoMod\DarkwoodPlanks\Library\PackageCache\com.unity.visualscripting@1.8.0\Editor\VisualScripting.Core\Dependencies\YamlDotNet\Unity.VisualScripting.YamlDotNet.dll
+Symbol file LoadedFromMemory doesn't match image C:\01-dev\EcoMod\DarkwoodPlanks\Library\PackageCache\com.unity.visualscripting@1.8.0\Editor\VisualScripting.Core\Dependencies\DotNetZip\Unity.VisualScripting.IonicZip.dll
+Symbol file LoadedFromMemory is not a mono symbol file
+- Loaded All Assemblies, in  0.529 seconds
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+Refreshing native plugins compatible for Editor in 1.55 ms, found 8 plugins.
+Native extension for WindowsStandalone target not found
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+TypeManager.Initialize took: 172ms
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.687 seconds
+Domain Reload Profiling: 1214ms
+	BeginReloadAssembly (146ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (4ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (44ms)
+	RebuildCommonClasses (25ms)
+	RebuildNativeTypeToScriptingClass (8ms)
+	initialDomainReloadingComplete (22ms)
+	LoadAllAssembliesAndSetupDomain (326ms)
+		LoadAssemblies (260ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (134ms)
+			TypeCache.Refresh (6ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (120ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (687ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (564ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (1ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (45ms)
+			ProcessInitializeOnLoadAttributes (432ms)
+			ProcessInitializeOnLoadMethodAttributes (79ms)
+			AfterProcessingInitializeOnLoad (3ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (6ms)
+Refreshing native plugins compatible for Editor in 1.50 ms, found 8 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 8 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6078 unused Assets / (2.3 MB). Loaded Objects now: 6621.
+Memory consumption went from 236.8 MB to 234.5 MB.
+Total: 5.320700 ms (FindLiveObjects: 0.365100 ms CreateObjectMapping: 0.181700 ms MarkObjects: 3.545400 ms  DeleteObjects: 1.227600 ms)
+
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 0 unused Assets / (4.4 MB). Loaded Objects now: 6621.
+Memory consumption went from 234.4 MB to 230.0 MB.
+Total: 3.893900 ms (FindLiveObjects: 0.195400 ms CreateObjectMapping: 0.061000 ms MarkObjects: 3.287800 ms  DeleteObjects: 0.349200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+Begin MonoManager ReloadAssembly
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+Symbol file LoadedFromMemory doesn't match image C:\01-dev\EcoMod\DarkwoodPlanks\Library\PackageCache\com.unity.visualscripting@1.8.0\Editor\VisualScripting.Core\Dependencies\YamlDotNet\Unity.VisualScripting.YamlDotNet.dll
+Symbol file LoadedFromMemory doesn't match image C:\01-dev\EcoMod\DarkwoodPlanks\Library\PackageCache\com.unity.visualscripting@1.8.0\Editor\VisualScripting.Core\Dependencies\DotNetZip\Unity.VisualScripting.IonicZip.dll
+Symbol file LoadedFromMemory is not a mono symbol file
+- Loaded All Assemblies, in  0.536 seconds
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+Refreshing native plugins compatible for Editor in 1.63 ms, found 8 plugins.
+Native extension for WindowsStandalone target not found
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+TypeManager.Initialize took: 182ms
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.803 seconds
+Domain Reload Profiling: 1338ms
+	BeginReloadAssembly (141ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (4ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (44ms)
+	RebuildCommonClasses (21ms)
+	RebuildNativeTypeToScriptingClass (8ms)
+	initialDomainReloadingComplete (23ms)
+	LoadAllAssembliesAndSetupDomain (342ms)
+		LoadAssemblies (264ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (142ms)
+			TypeCache.Refresh (6ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (127ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (803ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (670ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (2ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (52ms)
+			ProcessInitializeOnLoadAttributes (518ms)
+			ProcessInitializeOnLoadMethodAttributes (91ms)
+			AfterProcessingInitializeOnLoad (3ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (6ms)
+Refreshing native plugins compatible for Editor in 1.81 ms, found 8 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 8 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6078 unused Assets / (2.4 MB). Loaded Objects now: 6621.
+Memory consumption went from 239.2 MB to 236.8 MB.
+Total: 7.144900 ms (FindLiveObjects: 0.739100 ms CreateObjectMapping: 0.396200 ms MarkObjects: 4.503900 ms  DeleteObjects: 1.504600 ms)
+
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 0 unused Assets / (4.3 MB). Loaded Objects now: 6621.
+Memory consumption went from 236.8 MB to 232.4 MB.
+Total: 6.085500 ms (FindLiveObjects: 0.400200 ms CreateObjectMapping: 0.135500 ms MarkObjects: 5.052700 ms  DeleteObjects: 0.495800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+Begin MonoManager ReloadAssembly
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+Symbol file LoadedFromMemory doesn't match image C:\01-dev\EcoMod\DarkwoodPlanks\Library\PackageCache\com.unity.visualscripting@1.8.0\Editor\VisualScripting.Core\Dependencies\YamlDotNet\Unity.VisualScripting.YamlDotNet.dll
+Symbol file LoadedFromMemory doesn't match image C:\01-dev\EcoMod\DarkwoodPlanks\Library\PackageCache\com.unity.visualscripting@1.8.0\Editor\VisualScripting.Core\Dependencies\DotNetZip\Unity.VisualScripting.IonicZip.dll
+Symbol file LoadedFromMemory is not a mono symbol file
+- Loaded All Assemblies, in  0.552 seconds
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+Refreshing native plugins compatible for Editor in 1.39 ms, found 8 plugins.
+Native extension for WindowsStandalone target not found
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+TypeManager.Initialize took: 161ms
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.678 seconds
+Domain Reload Profiling: 1229ms
+	BeginReloadAssembly (161ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (4ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (47ms)
+	RebuildCommonClasses (23ms)
+	RebuildNativeTypeToScriptingClass (8ms)
+	initialDomainReloadingComplete (22ms)
+	LoadAllAssembliesAndSetupDomain (337ms)
+		LoadAssemblies (278ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (137ms)
+			TypeCache.Refresh (6ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (124ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (678ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (553ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (1ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (46ms)
+			ProcessInitializeOnLoadAttributes (419ms)
+			ProcessInitializeOnLoadMethodAttributes (80ms)
+			AfterProcessingInitializeOnLoad (3ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (6ms)
+Refreshing native plugins compatible for Editor in 1.56 ms, found 8 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 8 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6078 unused Assets / (2.7 MB). Loaded Objects now: 6621.
+Memory consumption went from 241.1 MB to 238.5 MB.
+Total: 5.680100 ms (FindLiveObjects: 0.407500 ms CreateObjectMapping: 0.343100 ms MarkObjects: 3.485200 ms  DeleteObjects: 1.443600 ms)
+
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 0 unused Assets / (4.1 MB). Loaded Objects now: 6621.
+Memory consumption went from 238.4 MB to 234.4 MB.
+Total: 4.134000 ms (FindLiveObjects: 0.202700 ms CreateObjectMapping: 0.087100 ms MarkObjects: 3.492800 ms  DeleteObjects: 0.350700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+Begin MonoManager ReloadAssembly
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+Symbol file LoadedFromMemory doesn't match image C:\01-dev\EcoMod\DarkwoodPlanks\Library\PackageCache\com.unity.visualscripting@1.8.0\Editor\VisualScripting.Core\Dependencies\YamlDotNet\Unity.VisualScripting.YamlDotNet.dll
+Symbol file LoadedFromMemory doesn't match image C:\01-dev\EcoMod\DarkwoodPlanks\Library\PackageCache\com.unity.visualscripting@1.8.0\Editor\VisualScripting.Core\Dependencies\DotNetZip\Unity.VisualScripting.IonicZip.dll
+Symbol file LoadedFromMemory is not a mono symbol file
+- Loaded All Assemblies, in  0.505 seconds
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+Refreshing native plugins compatible for Editor in 1.47 ms, found 8 plugins.
+Native extension for WindowsStandalone target not found
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+TypeManager.Initialize took: 159ms
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.661 seconds
+Domain Reload Profiling: 1165ms
+	BeginReloadAssembly (132ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (3ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (39ms)
+	RebuildCommonClasses (21ms)
+	RebuildNativeTypeToScriptingClass (8ms)
+	initialDomainReloadingComplete (22ms)
+	LoadAllAssembliesAndSetupDomain (320ms)
+		LoadAssemblies (247ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (133ms)
+			TypeCache.Refresh (6ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (119ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (662ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (541ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (1ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (42ms)
+			ProcessInitializeOnLoadAttributes (411ms)
+			ProcessInitializeOnLoadMethodAttributes (79ms)
+			AfterProcessingInitializeOnLoad (3ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (6ms)
+Refreshing native plugins compatible for Editor in 1.68 ms, found 8 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 8 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6078 unused Assets / (2.4 MB). Loaded Objects now: 6621.
+Memory consumption went from 243.1 MB to 240.6 MB.
+Total: 5.342800 ms (FindLiveObjects: 0.332800 ms CreateObjectMapping: 0.222300 ms MarkObjects: 3.497200 ms  DeleteObjects: 1.289600 ms)
+
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 0 unused Assets / (4.3 MB). Loaded Objects now: 6621.
+Memory consumption went from 240.6 MB to 236.3 MB.
+Total: 4.049500 ms (FindLiveObjects: 0.202200 ms CreateObjectMapping: 0.072100 ms MarkObjects: 3.385600 ms  DeleteObjects: 0.388800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+Begin MonoManager ReloadAssembly
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+Symbol file LoadedFromMemory doesn't match image C:\01-dev\EcoMod\DarkwoodPlanks\Library\PackageCache\com.unity.visualscripting@1.8.0\Editor\VisualScripting.Core\Dependencies\YamlDotNet\Unity.VisualScripting.YamlDotNet.dll
+Symbol file LoadedFromMemory doesn't match image C:\01-dev\EcoMod\DarkwoodPlanks\Library\PackageCache\com.unity.visualscripting@1.8.0\Editor\VisualScripting.Core\Dependencies\DotNetZip\Unity.VisualScripting.IonicZip.dll
+Symbol file LoadedFromMemory is not a mono symbol file
+- Loaded All Assemblies, in  0.521 seconds
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+Refreshing native plugins compatible for Editor in 1.60 ms, found 8 plugins.
+Native extension for WindowsStandalone target not found
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+TypeManager.Initialize took: 168ms
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.678 seconds
+Domain Reload Profiling: 1197ms
+	BeginReloadAssembly (143ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (3ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (46ms)
+	RebuildCommonClasses (29ms)
+	RebuildNativeTypeToScriptingClass (8ms)
+	initialDomainReloadingComplete (21ms)
+	LoadAllAssembliesAndSetupDomain (318ms)
+		LoadAssemblies (249ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (133ms)
+			TypeCache.Refresh (6ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (120ms)
+			ResolveRequiredComponents (4ms)
+	FinalizeReload (678ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (558ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (1ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (42ms)
+			ProcessInitializeOnLoadAttributes (429ms)
+			ProcessInitializeOnLoadMethodAttributes (79ms)
+			AfterProcessingInitializeOnLoad (3ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (6ms)
+Refreshing native plugins compatible for Editor in 1.80 ms, found 8 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 8 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6078 unused Assets / (2.8 MB). Loaded Objects now: 6621.
+Memory consumption went from 245.0 MB to 242.2 MB.
+Total: 5.826000 ms (FindLiveObjects: 0.371400 ms CreateObjectMapping: 0.269800 ms MarkObjects: 3.609700 ms  DeleteObjects: 1.573800 ms)
+
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 0 unused Assets / (4.0 MB). Loaded Objects now: 6621.
+Memory consumption went from 242.2 MB to 238.2 MB.
+Total: 4.285400 ms (FindLiveObjects: 0.267700 ms CreateObjectMapping: 0.083400 ms MarkObjects: 3.584600 ms  DeleteObjects: 0.348600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+Begin MonoManager ReloadAssembly
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+Symbol file LoadedFromMemory doesn't match image C:\01-dev\EcoMod\DarkwoodPlanks\Library\PackageCache\com.unity.visualscripting@1.8.0\Editor\VisualScripting.Core\Dependencies\YamlDotNet\Unity.VisualScripting.YamlDotNet.dll
+Symbol file LoadedFromMemory doesn't match image C:\01-dev\EcoMod\DarkwoodPlanks\Library\PackageCache\com.unity.visualscripting@1.8.0\Editor\VisualScripting.Core\Dependencies\DotNetZip\Unity.VisualScripting.IonicZip.dll
+Symbol file LoadedFromMemory is not a mono symbol file
+- Loaded All Assemblies, in  0.507 seconds
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+Refreshing native plugins compatible for Editor in 1.74 ms, found 8 plugins.
+Native extension for WindowsStandalone target not found
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+TypeManager.Initialize took: 162ms
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.670 seconds
+Domain Reload Profiling: 1176ms
+	BeginReloadAssembly (133ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (3ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (40ms)
+	RebuildCommonClasses (21ms)
+	RebuildNativeTypeToScriptingClass (8ms)
+	initialDomainReloadingComplete (22ms)
+	LoadAllAssembliesAndSetupDomain (322ms)
+		LoadAssemblies (251ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (131ms)
+			TypeCache.Refresh (6ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (118ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (670ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (546ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (1ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (43ms)
+			ProcessInitializeOnLoadAttributes (415ms)
+			ProcessInitializeOnLoadMethodAttributes (79ms)
+			AfterProcessingInitializeOnLoad (3ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (6ms)
+Refreshing native plugins compatible for Editor in 1.56 ms, found 8 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 8 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6078 unused Assets / (2.5 MB). Loaded Objects now: 6621.
+Memory consumption went from 246.9 MB to 244.5 MB.
+Total: 5.303800 ms (FindLiveObjects: 0.337500 ms CreateObjectMapping: 0.207500 ms MarkObjects: 3.501300 ms  DeleteObjects: 1.256500 ms)
+
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 0 unused Assets / (4.3 MB). Loaded Objects now: 6621.
+Memory consumption went from 244.4 MB to 240.1 MB.
+Total: 4.375100 ms (FindLiveObjects: 0.202200 ms CreateObjectMapping: 0.080300 ms MarkObjects: 3.537800 ms  DeleteObjects: 0.553900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+Begin MonoManager ReloadAssembly
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+Symbol file LoadedFromMemory doesn't match image C:\01-dev\EcoMod\DarkwoodPlanks\Library\PackageCache\com.unity.visualscripting@1.8.0\Editor\VisualScripting.Core\Dependencies\YamlDotNet\Unity.VisualScripting.YamlDotNet.dll
+Symbol file LoadedFromMemory doesn't match image C:\01-dev\EcoMod\DarkwoodPlanks\Library\PackageCache\com.unity.visualscripting@1.8.0\Editor\VisualScripting.Core\Dependencies\DotNetZip\Unity.VisualScripting.IonicZip.dll
+Symbol file LoadedFromMemory is not a mono symbol file
+- Loaded All Assemblies, in  0.529 seconds
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+Refreshing native plugins compatible for Editor in 1.62 ms, found 8 plugins.
+Native extension for WindowsStandalone target not found
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+TypeManager.Initialize took: 163ms
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.670 seconds
+Domain Reload Profiling: 1198ms
+	BeginReloadAssembly (139ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (3ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (43ms)
+	RebuildCommonClasses (24ms)
+	RebuildNativeTypeToScriptingClass (15ms)
+	initialDomainReloadingComplete (23ms)
+	LoadAllAssembliesAndSetupDomain (325ms)
+		LoadAssemblies (250ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (139ms)
+			TypeCache.Refresh (6ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (125ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (671ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (549ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (1ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (44ms)
+			ProcessInitializeOnLoadAttributes (419ms)
+			ProcessInitializeOnLoadMethodAttributes (78ms)
+			AfterProcessingInitializeOnLoad (3ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (6ms)
+Refreshing native plugins compatible for Editor in 1.47 ms, found 8 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 8 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6078 unused Assets / (2.3 MB). Loaded Objects now: 6621.
+Memory consumption went from 248.8 MB to 246.5 MB.
+Total: 5.199400 ms (FindLiveObjects: 0.325900 ms CreateObjectMapping: 0.187400 ms MarkObjects: 3.426700 ms  DeleteObjects: 1.258500 ms)
+
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 0 unused Assets / (4.4 MB). Loaded Objects now: 6621.
+Memory consumption went from 246.4 MB to 242.1 MB.
+Total: 3.919000 ms (FindLiveObjects: 0.176400 ms CreateObjectMapping: 0.062300 ms MarkObjects: 3.329600 ms  DeleteObjects: 0.350100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+Begin MonoManager ReloadAssembly
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+Symbol file LoadedFromMemory doesn't match image C:\01-dev\EcoMod\DarkwoodPlanks\Library\PackageCache\com.unity.visualscripting@1.8.0\Editor\VisualScripting.Core\Dependencies\YamlDotNet\Unity.VisualScripting.YamlDotNet.dll
+Symbol file LoadedFromMemory doesn't match image C:\01-dev\EcoMod\DarkwoodPlanks\Library\PackageCache\com.unity.visualscripting@1.8.0\Editor\VisualScripting.Core\Dependencies\DotNetZip\Unity.VisualScripting.IonicZip.dll
+Symbol file LoadedFromMemory is not a mono symbol file
+- Loaded All Assemblies, in  0.510 seconds
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+Refreshing native plugins compatible for Editor in 1.50 ms, found 8 plugins.
+Native extension for WindowsStandalone target not found
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+TypeManager.Initialize took: 150ms
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.634 seconds
+Domain Reload Profiling: 1143ms
+	BeginReloadAssembly (133ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (3ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (42ms)
+	RebuildCommonClasses (27ms)
+	RebuildNativeTypeToScriptingClass (9ms)
+	initialDomainReloadingComplete (22ms)
+	LoadAllAssembliesAndSetupDomain (319ms)
+		LoadAssemblies (242ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (136ms)
+			TypeCache.Refresh (6ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (122ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (634ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (518ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (1ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (42ms)
+			ProcessInitializeOnLoadAttributes (394ms)
+			ProcessInitializeOnLoadMethodAttributes (74ms)
+			AfterProcessingInitializeOnLoad (3ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (6ms)
+Refreshing native plugins compatible for Editor in 1.70 ms, found 8 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 8 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6078 unused Assets / (2.2 MB). Loaded Objects now: 6621.
+Memory consumption went from 250.8 MB to 248.5 MB.
+Total: 5.063800 ms (FindLiveObjects: 0.319200 ms CreateObjectMapping: 0.188700 ms MarkObjects: 3.443400 ms  DeleteObjects: 1.111800 ms)
+
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 0 unused Assets / (4.5 MB). Loaded Objects now: 6621.
+Memory consumption went from 248.5 MB to 244.0 MB.
+Total: 3.540700 ms (FindLiveObjects: 0.171300 ms CreateObjectMapping: 0.061400 ms MarkObjects: 2.996800 ms  DeleteObjects: 0.310700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 4119.702769 seconds.
+  path: Assets/Scenes/Icon_DarkPlanks.unity
+  artifactKey: Guid(7cad1b8be8a234641a7c8e258492e9af) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Icon_DarkPlanks.unity using Guid(7cad1b8be8a234641a7c8e258492e9af) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '85bd384aeca008efc9ed346aa9107cc3') in 0.0200658 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 1980.475970 seconds.
+  path: Assets/Scenes/DarkPlanks_Icon.unity
+  artifactKey: Guid(2bfe0e7871d642744add500b45237a3e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/DarkPlanks_Icon.unity using Guid(2bfe0e7871d642744add500b45237a3e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1bffa01fe3b522c339054adb745290a5') in 0.0007671 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 1021.200582 seconds.
+  path: Assets/EcoModKit/TemplateScene.unity
+  artifactKey: Guid(1d0b66e6a16b1dc45b721fdf9282e851) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/EcoModKit/TemplateScene.unity using Guid(1d0b66e6a16b1dc45b721fdf9282e851) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e6e1f4933c826a9889497f66e7d186f4') in 0.0007923 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 1302.152561 seconds.
+  path: Assets/DarkPlanks_Icon.png
+  artifactKey: Guid(4afa7093e9c90b548af2d99cb571001d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/DarkPlanks_Icon.png using Guid(4afa7093e9c90b548af2d99cb571001d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5fc6da677db9b08c83775b13e0a0a977') in 0.0466117 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 69.003173 seconds.
+  path: Assets/DarkPlanks_Icon.png
+  artifactKey: Guid(4afa7093e9c90b548af2d99cb571001d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/DarkPlanks_Icon.png using Guid(4afa7093e9c90b548af2d99cb571001d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1d42ee4d7a16bae66f4ffae583a6055f') in 0.0233879 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 105.150368 seconds.
+  path: Assets/Prefabs/DarkPlanksItem.prefab
+  artifactKey: Guid(ae75ecf8305376e4da7c6db76c1bde36) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/DarkPlanksItem.prefab using Guid(ae75ecf8305376e4da7c6db76c1bde36) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'aa670493de0a72e247e11eb7e6272283') in 0.0085603 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 18
+
+========================================================================
+Received Import Request.
+  Time since last request: 124.546248 seconds.
+  path: Assets/Prefabs/DarkPlanksItem.prefab
+  artifactKey: Guid(ae75ecf8305376e4da7c6db76c1bde36) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/DarkPlanksItem.prefab using Guid(ae75ecf8305376e4da7c6db76c1bde36) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6098a7e2b91cb7f0377e401c379a1d59') in 0.0020634 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 18
+
+========================================================================
+Received Import Request.
+  Time since last request: 155.706655 seconds.
+  path: Assets/Scenes/Icon Maker.unity
+  artifactKey: Guid(7cad1b8be8a234641a7c8e258492e9af) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Icon Maker.unity using Guid(7cad1b8be8a234641a7c8e258492e9af) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ac710df0fd25cf4dbbca4d95e6069aca') in 0.0004535 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 23.917634 seconds.
+  path: Assets/Scenes/DarkPlanksItem.unity
+  artifactKey: Guid(75ece9d43d6dcf44ca2d09d2771bf20d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/DarkPlanksItem.unity using Guid(75ece9d43d6dcf44ca2d09d2771bf20d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8997eac10e77ebfa251d00cf9a94afba') in 0.0003907 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Prepare
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+Begin MonoManager ReloadAssembly
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+Symbol file LoadedFromMemory doesn't match image C:\01-dev\EcoMod\DarkwoodPlanks\Library\PackageCache\com.unity.visualscripting@1.8.0\Editor\VisualScripting.Core\Dependencies\YamlDotNet\Unity.VisualScripting.YamlDotNet.dll
+Symbol file LoadedFromMemory doesn't match image C:\01-dev\EcoMod\DarkwoodPlanks\Library\PackageCache\com.unity.visualscripting@1.8.0\Editor\VisualScripting.Core\Dependencies\DotNetZip\Unity.VisualScripting.IonicZip.dll
+Symbol file LoadedFromMemory is not a mono symbol file
+- Loaded All Assemblies, in  0.534 seconds
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+Refreshing native plugins compatible for Editor in 1.53 ms, found 8 plugins.
+Native extension for WindowsStandalone target not found
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+TypeManager.Initialize took: 175ms
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.743 seconds
+Domain Reload Profiling: 1276ms
+	BeginReloadAssembly (146ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (3ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (49ms)
+	RebuildCommonClasses (21ms)
+	RebuildNativeTypeToScriptingClass (8ms)
+	initialDomainReloadingComplete (22ms)
+	LoadAllAssembliesAndSetupDomain (335ms)
+		LoadAssemblies (261ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (137ms)
+			TypeCache.Refresh (6ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (123ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (743ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (603ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (2ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (49ms)
+			ProcessInitializeOnLoadAttributes (456ms)
+			ProcessInitializeOnLoadMethodAttributes (89ms)
+			AfterProcessingInitializeOnLoad (3ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (6ms)
+Refreshing native plugins compatible for Editor in 1.53 ms, found 8 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 8 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6078 unused Assets / (2.5 MB). Loaded Objects now: 6623.
+Memory consumption went from 252.7 MB to 250.2 MB.
+Total: 5.735500 ms (FindLiveObjects: 0.333000 ms CreateObjectMapping: 0.194200 ms MarkObjects: 3.789100 ms  DeleteObjects: 1.418300 ms)
+
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 0 unused Assets / (4.2 MB). Loaded Objects now: 6623.
+Memory consumption went from 250.2 MB to 245.9 MB.
+Total: 4.082200 ms (FindLiveObjects: 0.196600 ms CreateObjectMapping: 0.079400 ms MarkObjects: 3.450400 ms  DeleteObjects: 0.355200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 163.140286 seconds.
+  path: Assets/TemplateScene.unity
+  artifactKey: Guid(c9c44a6d0297aab4088759c35afbceba) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TemplateScene.unity using Guid(c9c44a6d0297aab4088759c35afbceba) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '93505b858ddbbefed3ffe69a01c1aecc') in 0.0030721 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 54.714305 seconds.
+  path: Assets/EcoModKit/TemplateScene.unity
+  artifactKey: Guid(1d0b66e6a16b1dc45b721fdf9282e851) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/EcoModKit/TemplateScene.unity using Guid(1d0b66e6a16b1dc45b721fdf9282e851) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '9ea262703f8a4018a332e695e7acdae2') in 0.0004866 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.846789 seconds.
+  path: Assets/EcoModKit/TemplateSceneSettings.lighting
+  artifactKey: Guid(b884c5a4749fa2a46ad2fe58f34b2128) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/EcoModKit/TemplateSceneSettings.lighting using Guid(b884c5a4749fa2a46ad2fe58f34b2128) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4bca35f34818f1845ce4be71be5d294a') in 0.0086026 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 15.500856 seconds.
+  path: Assets/Scenes/DarkPlanksScene.unity
+  artifactKey: Guid(9fc0d4010bbf28b4594072e72b8655ab) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/DarkPlanksScene.unity using Guid(9fc0d4010bbf28b4594072e72b8655ab) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f801fd7e8b01a17ce9badabaac867f59') in 0.0003851 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.659850 seconds.
+  path: Assets/Scenes/DarkPlanksItem.unity
+  artifactKey: Guid(75ece9d43d6dcf44ca2d09d2771bf20d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/DarkPlanksItem.unity using Guid(75ece9d43d6dcf44ca2d09d2771bf20d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5420cadebad33309b38b6ff6fe989638') in 0.0004566 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 55.271494 seconds.
+  path: Assets/EcoModKit/TemplateScene.unity
+  artifactKey: Guid(1d0b66e6a16b1dc45b721fdf9282e851) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/EcoModKit/TemplateScene.unity using Guid(1d0b66e6a16b1dc45b721fdf9282e851) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'eef41d2a2bd6caf43e13de5fb32285f7') in 0.0003904 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 723.474799 seconds.
+  path: Assets/DarkPlanks_Icon.png
+  artifactKey: Guid(4afa7093e9c90b548af2d99cb571001d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/DarkPlanks_Icon.png using Guid(4afa7093e9c90b548af2d99cb571001d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ba8d29f24ed5c3ff0b28ce65c0ef01a0') in 0.0476555 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 1149.967486 seconds.
+  path: Assets/Prefabs/DarkPlanksItem.prefab
+  artifactKey: Guid(ae75ecf8305376e4da7c6db76c1bde36) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/DarkPlanksItem.prefab using Guid(ae75ecf8305376e4da7c6db76c1bde36) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4142ad20e761f28ab7e88a2a2ef3e26f') in 0.0127573 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 18
+
+========================================================================
+Received Import Request.
+  Time since last request: 1390.912117 seconds.
+  path: Assets/TemplateScene.unity
+  artifactKey: Guid(c9c44a6d0297aab4088759c35afbceba) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TemplateScene.unity using Guid(c9c44a6d0297aab4088759c35afbceba) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '96f2735155f90324c7eb1d2d1de7004d') in 0.0008866 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 120.594526 seconds.
+  path: Assets/Icons
+  artifactKey: Guid(f4cc6613a565f34449993db047e46cbe) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Icons using Guid(f4cc6613a565f34449993db047e46cbe) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8e9855ef9601bb88ab8b17f73a8168a7') in 0.0006057 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 22.969770 seconds.
+  path: Assets/Icons/bg1.png
+  artifactKey: Guid(7d147b374da5893429efab9804d33cd4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Icons/bg1.png using Guid(7d147b374da5893429efab9804d33cd4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0cc3800443c65ad3c67f5fbc21df698c') in 0.0165329 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 18.602537 seconds.
+  path: Assets/Icons/bg1.png
+  artifactKey: Guid(7d147b374da5893429efab9804d33cd4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Icons/bg1.png using Guid(7d147b374da5893429efab9804d33cd4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7777a4742a9e864d79eca92b11394d6c') in 0.0139903 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 20.605881 seconds.
+  path: Assets/Icons/bg1.png
+  artifactKey: Guid(7d147b374da5893429efab9804d33cd4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Icons/bg1.png using Guid(7d147b374da5893429efab9804d33cd4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '3456b836b4bb7e2fb1ead2a195cefb1d') in 0.015897 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 78.312127 seconds.
+  path: Assets/TemplateScene.unity
+  artifactKey: Guid(c9c44a6d0297aab4088759c35afbceba) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TemplateScene.unity using Guid(c9c44a6d0297aab4088759c35afbceba) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'aae6db6b33acc99f04dcbc675e225577') in 0.0005382 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 53.275303 seconds.
+  path: Assets/TemplateScene.unity
+  artifactKey: Guid(c9c44a6d0297aab4088759c35afbceba) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TemplateScene.unity using Guid(c9c44a6d0297aab4088759c35afbceba) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '70d98176688ca2858f50b3f1fca612de') in 0.000456 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 227.190754 seconds.
+  path: Assets/Scenes/DarkPlanksScene.unity
+  artifactKey: Guid(9fc0d4010bbf28b4594072e72b8655ab) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/DarkPlanksScene.unity using Guid(9fc0d4010bbf28b4594072e72b8655ab) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '46912a1f10c7a111b752a69a9d2fc780') in 0.0006993 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 8.046597 seconds.
+  path: Assets/EcoLibs/Utils
+  artifactKey: Guid(be79aff212d58444c9462031a90736a8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/EcoLibs/Utils using Guid(be79aff212d58444c9462031a90736a8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '3832a3e6474a24d4a7570968fd7776c2') in 0.0004623 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 7.811315 seconds.
+  path: Assets/TemplateScene.unity
+  artifactKey: Guid(c9c44a6d0297aab4088759c35afbceba) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TemplateScene.unity using Guid(c9c44a6d0297aab4088759c35afbceba) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '54df5808a4fa67d0dd9d581a6099f689') in 0.0004321 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 11.184139 seconds.
+  path: Assets/TemplateSceneSettings.lighting
+  artifactKey: Guid(0b44d9f3014795441ac06155de628665) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TemplateSceneSettings.lighting using Guid(0b44d9f3014795441ac06155de628665) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7a9e9654d3cca798c9d784fd90e71348') in 0.0012973 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 15.806430 seconds.
+  path: Assets/Scenes/DarkPlanks.unity
+  artifactKey: Guid(c9c44a6d0297aab4088759c35afbceba) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/DarkPlanks.unity using Guid(c9c44a6d0297aab4088759c35afbceba) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '340e0eecae678b8cccbd34b7f54310e1') in 0.0004406 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 885.097938 seconds.
+  path: Assets/Models/DarkPlanksSlope_Mesh.obj
+  artifactKey: Guid(e8f6fecf72d6ce445834c24bc3aade30) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/DarkPlanksSlope_Mesh.obj using Guid(e8f6fecf72d6ce445834c24bc3aade30) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '07a86510493a7135e834bd42933308fb') in 0.1157928 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 20.995219 seconds.
+  path: Assets/Prefabs/DarkPlanksSlope.prefab
+  artifactKey: Guid(fe20e8fdefb51394fadcaded10ee8f40) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/DarkPlanksSlope.prefab using Guid(fe20e8fdefb51394fadcaded10ee8f40) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '596efe438339b8437e56a98ffd629450') in 0.0291727 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 7.568087 seconds.
+  path: Assets/Prefabs/DarkPlanksSlope.prefab
+  artifactKey: Guid(fe20e8fdefb51394fadcaded10ee8f40) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/DarkPlanksSlope.prefab using Guid(fe20e8fdefb51394fadcaded10ee8f40) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f134e5a40d9e4a319224b800a9f50ad5') in 0.0117039 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 17
+
+========================================================================
+Received Import Request.
+  Time since last request: 1553.211466 seconds.
+  path: Assets/Prefabs/DarkPlanksSlope.prefab
+  artifactKey: Guid(fe20e8fdefb51394fadcaded10ee8f40) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/DarkPlanksSlope.prefab using Guid(fe20e8fdefb51394fadcaded10ee8f40) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'eb925fafc8bb38c0c1a7736df8dfadd0') in 0.0146062 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 236.676930 seconds.
+  path: Assets/Builders/NewBuilder.asset
+  artifactKey: Guid(c28e90aba6606724ebf26c6fab325e94) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/NewBuilder.asset using Guid(c28e90aba6606724ebf26c6fab325e94) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f7e47953a2f0ae9be3911ed8bc7aa744') in 0.002002 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 14.388636 seconds.
+  path: Assets/Builders/DarkPlanksSlope.asset
+  artifactKey: Guid(c28e90aba6606724ebf26c6fab325e94) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanksSlope.asset using Guid(c28e90aba6606724ebf26c6fab325e94) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '9593d2d8acd7cbc7b5a701fffb3426b4') in 0.0008714 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 138.584728 seconds.
+  path: Assets/Builders/DarkPlanksSlope.asset
+  artifactKey: Guid(c28e90aba6606724ebf26c6fab325e94) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanksSlope.asset using Guid(c28e90aba6606724ebf26c6fab325e94) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '019e9a4163a07b0f07a58fd41cd4db19') in 0.0019219 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 5680.829317 seconds.
+  path: Assets/Builders/DarkPlanksSlope.asset
+  artifactKey: Guid(c28e90aba6606724ebf26c6fab325e94) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanksSlope.asset using Guid(c28e90aba6606724ebf26c6fab325e94) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '532fc2cbc11f5df5558b6668c01a6e40') in 0.0045869 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 587.427337 seconds.
+  path: Assets/Builders/DarkPlanksSlope.asset
+  artifactKey: Guid(c28e90aba6606724ebf26c6fab325e94) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanksSlope.asset using Guid(c28e90aba6606724ebf26c6fab325e94) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter)BlockMeshLodGroup DarkPlanksSlope: LOD0 mesh DarkPlanksSlope isn't marked as readable
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogError (object)
+BlockMeshLodGroup:OnValidate () (at Assets/EcoModKit/VoxelEngine/BlockMeshLodGroup.cs:52)
+
+(Filename: Assets/EcoModKit/VoxelEngine/BlockMeshLodGroup.cs Line: 52)
+
+ -> (artifact id: 'f9a293ce8cbf244663a3aca9ecea3c9e') in 0.0099859 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 50.881981 seconds.
+  path: Assets/Prefabs/DarkPlanksSlope.prefab
+  artifactKey: Guid(fe20e8fdefb51394fadcaded10ee8f40) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/DarkPlanksSlope.prefab using Guid(fe20e8fdefb51394fadcaded10ee8f40) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter)BlockMeshLodGroup DarkPlanksSlope: LOD0 mesh DarkPlanksSlope isn't marked as readable
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogError (object)
+BlockMeshLodGroup:OnValidate () (at Assets/EcoModKit/VoxelEngine/BlockMeshLodGroup.cs:52)
+
+(Filename: Assets/EcoModKit/VoxelEngine/BlockMeshLodGroup.cs Line: 52)
+
+ -> (artifact id: 'd3ae37cc931ea11cfb1eafb494d3475f') in 0.0018119 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 1594.725613 seconds.
+  path: Assets/Builders/DarkPlanksSlope.asset
+  artifactKey: Guid(c28e90aba6606724ebf26c6fab325e94) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanksSlope.asset using Guid(c28e90aba6606724ebf26c6fab325e94) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f96c54f89111b0fb4f2995d232f19410') in 0.0045076 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 39.864446 seconds.
+  path: Assets/DarkPlanksBlockSet.asset
+  artifactKey: Guid(908a3b988806741429c4bb6f84bf5fc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/DarkPlanksBlockSet.asset using Guid(908a3b988806741429c4bb6f84bf5fc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '61382d20c2b02b13737bde33d289cef5') in 0.0085633 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 21
+
+========================================================================
+Received Import Request.
+  Time since last request: 32.874916 seconds.
+  path: Assets/Builders/DarkPlanksSlope 90.asset
+  artifactKey: Guid(2aea0c4ae35e7294082bf33c5b71ab49) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanksSlope 90.asset using Guid(2aea0c4ae35e7294082bf33c5b71ab49) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '438cf2f0267f7de8a295ad65b84cdef9') in 0.0022811 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000010 seconds.
+  path: Assets/Builders/DarkPlanksSlope 270.asset
+  artifactKey: Guid(20e822b8f373a2540966ce71dd38ee8b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanksSlope 270.asset using Guid(20e822b8f373a2540966ce71dd38ee8b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '817d33a3128b451c982058a3218d384e') in 0.0021522 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 287.751214 seconds.
+  path: Assets/Prefabs/DarkPlanksSlope.prefab
+  artifactKey: Guid(fe20e8fdefb51394fadcaded10ee8f40) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/DarkPlanksSlope.prefab using Guid(fe20e8fdefb51394fadcaded10ee8f40) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '503ef13d2298af80806e6d7aec31d4a6') in 0.0294961 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 4.509538 seconds.
+  path: Assets/Builders/DarkPlanksSlope.asset
+  artifactKey: Guid(c28e90aba6606724ebf26c6fab325e94) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanksSlope.asset using Guid(c28e90aba6606724ebf26c6fab325e94) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e003097f07c9e9599312639f6fa1e2a8') in 0.0025079 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 19
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000008 seconds.
+  path: Assets/Builders/DarkPlanksSlope 270.asset
+  artifactKey: Guid(20e822b8f373a2540966ce71dd38ee8b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanksSlope 270.asset using Guid(20e822b8f373a2540966ce71dd38ee8b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '51ce66da0bb68722761d054779db258c') in 0.0014438 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 19
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000011 seconds.
+  path: Assets/Builders/DarkPlanksSlope 180.asset
+  artifactKey: Guid(9f74cdea590c2c846b5d8a35d4ad06f2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanksSlope 180.asset using Guid(9f74cdea590c2c846b5d8a35d4ad06f2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8aa3b3c91bcab2b98c3c1523b58fd86a') in 0.0019409 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 19
+
+========================================================================
+Received Import Request.
+  Time since last request: 1406.521775 seconds.
+  path: Assets/Builders/DarkPlanksSlope.asset
+  artifactKey: Guid(c28e90aba6606724ebf26c6fab325e94) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanksSlope.asset using Guid(c28e90aba6606724ebf26c6fab325e94) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '05ec3ff6a64bdb3b3400c581e9016ca2') in 0.0302212 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Builders/DarkPlanksSlope 270.asset
+  artifactKey: Guid(20e822b8f373a2540966ce71dd38ee8b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanksSlope 270.asset using Guid(20e822b8f373a2540966ce71dd38ee8b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'fb432829b7f16ac9b4a98208c5d4fda1') in 0.0096076 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 2134.046235 seconds.
+  path: Assets/Scenes/DarkPlanks.unity
+  artifactKey: Guid(c9c44a6d0297aab4088759c35afbceba) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/DarkPlanks.unity using Guid(c9c44a6d0297aab4088759c35afbceba) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7cb434e31c16963a307c62e4d0b74aa7') in 0.0008554 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 1980.967325 seconds.
+  path: Assets/Models/DarkPlanksSlope_Mesh.obj
+  artifactKey: Guid(e8f6fecf72d6ce445834c24bc3aade30) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/DarkPlanksSlope_Mesh.obj using Guid(e8f6fecf72d6ce445834c24bc3aade30) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f4fc6d11ae06061177fe7be4e775da77') in 0.0391369 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 118.194557 seconds.
+  path: Assets/Art/ThirdPartyPublic/DOTween/Editor/Imgs/DOTweenIcon.png
+  artifactKey: Guid(580087454853fc14fbdf7368428136bf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/ThirdPartyPublic/DOTween/Editor/Imgs/DOTweenIcon.png using Guid(580087454853fc14fbdf7368428136bf) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '165b606d847a1b006eaca7a104bf9479') in 0.0134893 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Art/ThirdPartyPublic/DOTween/Editor/Imgs/Footer_dark.png
+  artifactKey: Guid(296fdd84eac6c5a40a51e37312ee3b69) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/ThirdPartyPublic/DOTween/Editor/Imgs/Footer_dark.png using Guid(296fdd84eac6c5a40a51e37312ee3b69) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1b0d288e958656ff0d31555dc6e46bc0') in 0.0115655 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.006163 seconds.
+  path: Assets/Art/ThirdPartyPublic/DOTween/Editor/Imgs/Header.jpg
+  artifactKey: Guid(2f26f6ee3c1bc02489743f239dcef200) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/ThirdPartyPublic/DOTween/Editor/Imgs/Header.jpg using Guid(2f26f6ee3c1bc02489743f239dcef200) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '944e4d5e5486a0348c0a7841a290989f') in 0.0130794 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 558.461707 seconds.
+  path: Assets/Prefabs/DarkPlanksSlope.prefab
+  artifactKey: Guid(fe20e8fdefb51394fadcaded10ee8f40) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/DarkPlanksSlope.prefab using Guid(fe20e8fdefb51394fadcaded10ee8f40) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1da72581eba73c7e4398aa86c19d6228') in 0.025938 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 4337.224757 seconds.
+  path: Assets/Models/TemplateScene.unity
+  artifactKey: Guid(d9590e0b0d451714aa12ca1f8a04eb28) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/TemplateScene.unity using Guid(d9590e0b0d451714aa12ca1f8a04eb28) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b7b8b122647ff2123dadeb03683d16a7') in 0.0009008 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 10.380826 seconds.
+  path: Assets/Models/DarkPlanksSlope_Mesh 1.obj
+  artifactKey: Guid(f6eb4ca57113c1c47b54c7df545480ec) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/DarkPlanksSlope_Mesh 1.obj using Guid(f6eb4ca57113c1c47b54c7df545480ec) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1adb5d45dd96b52d50e42b8d41dfe3d3') in 0.0265262 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 12.016764 seconds.
+  path: Assets/Models/DarkPlanksSlope_Mesh - old.obj
+  artifactKey: Guid(e8f6fecf72d6ce445834c24bc3aade30) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/DarkPlanksSlope_Mesh - old.obj using Guid(e8f6fecf72d6ce445834c24bc3aade30) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1f8ac255a6459b5afdefe8ab2dd8eb21') in 0.0332654 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 12.247623 seconds.
+  path: Assets/Models/DarkPlanksSlope_Mesh.obj
+  artifactKey: Guid(f6eb4ca57113c1c47b54c7df545480ec) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/DarkPlanksSlope_Mesh.obj using Guid(f6eb4ca57113c1c47b54c7df545480ec) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2438f72c129190da51371c7b781bf6a0') in 0.038129 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 9.453413 seconds.
+  path: Assets/Models/DarkPlanksSlope_Mesh.obj
+  artifactKey: Guid(f6eb4ca57113c1c47b54c7df545480ec) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/DarkPlanksSlope_Mesh.obj using Guid(f6eb4ca57113c1c47b54c7df545480ec) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4daa0e9f93cff2471cc1efb841633c6a') in 0.0384695 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 11.966512 seconds.
+  path: Assets/Prefabs/DarkPlanksSlope.prefab
+  artifactKey: Guid(fe20e8fdefb51394fadcaded10ee8f40) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/DarkPlanksSlope.prefab using Guid(fe20e8fdefb51394fadcaded10ee8f40) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '68c17efeee8a3b10e2fa27ae5eabdb22') in 0.01445 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 18.612487 seconds.
+  path: Assets/Prefabs/DarkPlanksSlope.prefab
+  artifactKey: Guid(fe20e8fdefb51394fadcaded10ee8f40) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/DarkPlanksSlope.prefab using Guid(fe20e8fdefb51394fadcaded10ee8f40) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f1319614cef5120a43213c90b2c7b935') in 0.0142874 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 1156.931631 seconds.
+  path: Assets/Models/DarkPlanksSlope_Mesh.obj
+  artifactKey: Guid(f6eb4ca57113c1c47b54c7df545480ec) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/DarkPlanksSlope_Mesh.obj using Guid(f6eb4ca57113c1c47b54c7df545480ec) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b4a3cf9a195fd22f275c6276c3635ec7') in 0.0300315 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 2858.167350 seconds.
+  path: Assets/Models/DarkPlanksSlope_Mesh.obj
+  artifactKey: Guid(f6eb4ca57113c1c47b54c7df545480ec) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/DarkPlanksSlope_Mesh.obj using Guid(f6eb4ca57113c1c47b54c7df545480ec) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5fc9f8be96441bc040802eb522fcf6ca') in 0.0253591 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 12.444733 seconds.
+  path: Assets/Models/DarkPlanksSlope_Mesh.obj
+  artifactKey: Guid(f6eb4ca57113c1c47b54c7df545480ec) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/DarkPlanksSlope_Mesh.obj using Guid(f6eb4ca57113c1c47b54c7df545480ec) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c452786166a76ba67b1a08a2d1aaa1fe') in 0.0393301 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 11.916755 seconds.
+  path: Assets/Prefabs/DarkPlanksSlope.prefab
+  artifactKey: Guid(fe20e8fdefb51394fadcaded10ee8f40) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/DarkPlanksSlope.prefab using Guid(fe20e8fdefb51394fadcaded10ee8f40) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b42b8fecc686b233356744617ca27300') in 0.0017087 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 45.614741 seconds.
+  path: Assets/Prefabs/DarkPlanksSlope.prefab
+  artifactKey: Guid(fe20e8fdefb51394fadcaded10ee8f40) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/DarkPlanksSlope.prefab using Guid(fe20e8fdefb51394fadcaded10ee8f40) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e18ff368d09cccd9236c7aa29c2170ef') in 0.0162127 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 1714.703889 seconds.
+  path: Assets/DarkPlanksBlockSet.asset
+  artifactKey: Guid(908a3b988806741429c4bb6f84bf5fc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/DarkPlanksBlockSet.asset using Guid(908a3b988806741429c4bb6f84bf5fc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '339e1f4519d6fa953008a7d64b6fc7c2') in 0.0279792 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 20
+
+========================================================================
+Received Import Request.
+  Time since last request: 605.422673 seconds.
+  path: Assets/Models/Cube_Mesh.obj
+  artifactKey: Guid(14fb90564f6020d4b8a4901e16b9edb0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/Cube_Mesh.obj using Guid(14fb90564f6020d4b8a4901e16b9edb0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'db2db91c7adce7f238c797030d946b16') in 0.0374017 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 39.384260 seconds.
+  path: Assets/Models/Cube_Mesh.obj
+  artifactKey: Guid(14fb90564f6020d4b8a4901e16b9edb0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/Cube_Mesh.obj using Guid(14fb90564f6020d4b8a4901e16b9edb0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '60d0eac05ace21ac0f2dd84b30c8c98f') in 0.0210438 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 12
+
+========================================================================
+Received Import Request.
+  Time since last request: 26.488898 seconds.
+  path: Assets/Prefabs/DarkPlanks.prefab
+  artifactKey: Guid(8a049fb80205f87499617a067c89f474) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/DarkPlanks.prefab using Guid(8a049fb80205f87499617a067c89f474) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '246f166d0f26d05c3d8477605963a7c8') in 0.0137917 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 36650.924029 seconds.
+  path: Assets/Models/DarkPlanksWall.obj
+  artifactKey: Guid(4171f081c2d9c184d8eb8297feda3848) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/DarkPlanksWall.obj using Guid(4171f081c2d9c184d8eb8297feda3848) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8d3f1aecb51ced33fed4408fd1d70f9c') in 0.0513089 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 15.939225 seconds.
+  path: Assets/Models/DarkPlanksWall.obj
+  artifactKey: Guid(4171f081c2d9c184d8eb8297feda3848) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/DarkPlanksWall.obj using Guid(4171f081c2d9c184d8eb8297feda3848) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'dff63445d9778292095a31b96c7a6822') in 0.0255468 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 156.033214 seconds.
+  path: Assets/Models/DarkPlanksWall.obj
+  artifactKey: Guid(4171f081c2d9c184d8eb8297feda3848) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/DarkPlanksWall.obj using Guid(4171f081c2d9c184d8eb8297feda3848) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '01bec0c99ddadf5bc9a1fa699d77d40b') in 0.0429049 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 8.556854 seconds.
+  path: Assets/Models/DarkPlanksWall.obj
+  artifactKey: Guid(4171f081c2d9c184d8eb8297feda3848) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/DarkPlanksWall.obj using Guid(4171f081c2d9c184d8eb8297feda3848) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '928bec4edc07ef709ead7f4ffabd99c1') in 0.0229294 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 9.682112 seconds.
+  path: Assets/Models/DarkPlanksWall.obj
+  artifactKey: Guid(4171f081c2d9c184d8eb8297feda3848) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/DarkPlanksWall.obj using Guid(4171f081c2d9c184d8eb8297feda3848) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2df6c9fd1e6bf35fe50e4ab512812850') in 0.0218078 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 37.197274 seconds.
+  path: Assets/Prefabs/DarkPlanksWall.prefab
+  artifactKey: Guid(81b5ef0667bdb8949add22b59d0e565a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/DarkPlanksWall.prefab using Guid(81b5ef0667bdb8949add22b59d0e565a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '739f2bb95cb47b7eff6b824682113a15') in 0.00994 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 76.421319 seconds.
+  path: Assets/Builders/Slopes
+  artifactKey: Guid(ab61b79642271514eb67c01c12410788) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/Slopes using Guid(ab61b79642271514eb67c01c12410788) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c4f9018bdf7f72af2db5117079b54ba8') in 0.0006695 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 11.384014 seconds.
+  path: Assets/Builders/NewBuilder.asset
+  artifactKey: Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/NewBuilder.asset using Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '749419fe15d81b237c9fa0a3b615843b') in 0.0012781 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 10.049596 seconds.
+  path: Assets/Builders/DarkPlanksWall.asset
+  artifactKey: Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanksWall.asset using Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '276399eb3b8646eb888cb9dfb9be31f0') in 0.0008936 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 13556.368556 seconds.
+  path: Assets/Models/DarkPlanksCrossWall.obj
+  artifactKey: Guid(fee4f0026e3ac664a8fd64ee00cafa08) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/DarkPlanksCrossWall.obj using Guid(fee4f0026e3ac664a8fd64ee00cafa08) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '63b7f97212a4cb9e44722920ba2b5c51') in 0.0521197 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 16.196993 seconds.
+  path: Assets/Models/DarkPlanksCrossWall.obj
+  artifactKey: Guid(fee4f0026e3ac664a8fd64ee00cafa08) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/DarkPlanksCrossWall.obj using Guid(fee4f0026e3ac664a8fd64ee00cafa08) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'cc510a0f26d3695358c89f1428356db2') in 0.0356033 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 203.073713 seconds.
+  path: Assets/Models/DarkPlanksTWall.obj
+  artifactKey: Guid(b769ba6284057c840820dbf5cc2c0374) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/DarkPlanksTWall.obj using Guid(b769ba6284057c840820dbf5cc2c0374) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ab4d6e7e86c25a5ace87a2c072f9d9d5') in 0.0334493 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 13.064122 seconds.
+  path: Assets/Models/DarkPlanksTWall.obj
+  artifactKey: Guid(b769ba6284057c840820dbf5cc2c0374) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/DarkPlanksTWall.obj using Guid(b769ba6284057c840820dbf5cc2c0374) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f783cdae87b4d2b4d278d0ac265299fe') in 0.0248624 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 180.814484 seconds.
+  path: Assets/Models/DarkPlanksCornerWall.obj
+  artifactKey: Guid(b63bc23eafa101244bb64e0074869639) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/DarkPlanksCornerWall.obj using Guid(b63bc23eafa101244bb64e0074869639) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '57bc94099c347046beeb0f473fe0babd') in 0.0244469 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 201.596405 seconds.
+  path: Assets/Models/DarkPlanksCornerWall.obj
+  artifactKey: Guid(b63bc23eafa101244bb64e0074869639) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/DarkPlanksCornerWall.obj using Guid(b63bc23eafa101244bb64e0074869639) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '561402999ac85c24d77bcf1e87b9fedc') in 0.0589667 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 297.260095 seconds.
+  path: Assets/Builders/DarkPlanksWall.asset
+  artifactKey: Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanksWall.asset using Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '431bfb4a2e88aa11b7fec89e7cfb0476') in 0.0027652 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 10.577488 seconds.
+  path: Assets/Prefabs/DarkPlanksSlope.prefab
+  artifactKey: Guid(fe20e8fdefb51394fadcaded10ee8f40) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/DarkPlanksSlope.prefab using Guid(fe20e8fdefb51394fadcaded10ee8f40) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f311c56c3269a18b2423e44605898ef0') in 0.0176574 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 82.171688 seconds.
+  path: Assets/Prefabs/DarkPlanksCrossWall.prefab
+  artifactKey: Guid(2fbfb25d285e6f24bbfe03a57970bbbf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/DarkPlanksCrossWall.prefab using Guid(2fbfb25d285e6f24bbfe03a57970bbbf) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '16092e2de336e7f98e90ddb1383e8967') in 0.0143491 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 57.359347 seconds.
+  path: Assets/Prefabs/DarkPlanksTWall.prefab
+  artifactKey: Guid(0eea02ed518717d49b5d6a4a282144de) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/DarkPlanksTWall.prefab using Guid(0eea02ed518717d49b5d6a4a282144de) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '3b0c232eea86aae78a8a7bfbc190493b') in 0.0111728 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 1216.119029 seconds.
+  path: Assets/Builders/DarkPlanksWall.asset
+  artifactKey: Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanksWall.asset using Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7774439daa022d954f2b5111363146bd') in 0.0038536 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 16
+
+========================================================================
+Received Import Request.
+  Time since last request: 528.605736 seconds.
+  path: Assets/Builders/DarkPlanksWall.asset
+  artifactKey: Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanksWall.asset using Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0a8c60704b25be8716797314e0f7ca4f') in 0.0029815 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 16
+
+========================================================================
+Received Import Request.
+  Time since last request: 420.058779 seconds.
+  path: Assets/Builders/DarkPlanksWall.asset
+  artifactKey: Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanksWall.asset using Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'bb35365520fe1be3784134a942c21c2d') in 0.0026339 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 16
+
+========================================================================
+Received Import Request.
+  Time since last request: 13.488016 seconds.
+  path: Assets/Builders/DarkPlanksWall.asset
+  artifactKey: Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanksWall.asset using Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd4d1d5b51e3bbec74829eb3557ff2c90') in 0.0022631 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 16
+
+========================================================================
+Received Import Request.
+  Time since last request: 15.087260 seconds.
+  path: Assets/Builders/DarkPlanksWall.asset
+  artifactKey: Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanksWall.asset using Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '461667500cdbe48c401ef040c7bea6de') in 0.00195 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 16
+
+========================================================================
+Received Import Request.
+  Time since last request: 4.842237 seconds.
+  path: Assets/Builders/DarkPlanksWall.asset
+  artifactKey: Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanksWall.asset using Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5ecd1364a81a3fbef80728b3669108ee') in 0.0018548 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 16
+
+========================================================================
+Received Import Request.
+  Time since last request: 12.619362 seconds.
+  path: Assets/Builders/DarkPlanksWall.asset
+  artifactKey: Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanksWall.asset using Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0fcf2756a44456d78d66a2976b9d69f8') in 0.0018891 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 16
+
+========================================================================
+Received Import Request.
+  Time since last request: 4.963419 seconds.
+  path: Assets/Builders/DarkPlanksWall.asset
+  artifactKey: Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanksWall.asset using Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'cb5573baabab8a2c3be05a9bd5b56b63') in 0.0019506 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 16
+
+========================================================================
+Received Import Request.
+  Time since last request: 171.615257 seconds.
+  path: Assets/Builders/DarkPlanksWall.asset
+  artifactKey: Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanksWall.asset using Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '649a15bd85f87a310b08a5510ca3e424') in 0.0023141 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 16
+
+========================================================================
+Received Import Request.
+  Time since last request: 4.314240 seconds.
+  path: Assets/Builders/DarkPlanksWall.asset
+  artifactKey: Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanksWall.asset using Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd672ab0b42921d7ff338a71639fde266') in 0.0019793 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 16
+
+========================================================================
+Received Import Request.
+  Time since last request: 837.678725 seconds.
+  path: Assets/DarkPlanksBlockSet.asset
+  artifactKey: Guid(908a3b988806741429c4bb6f84bf5fc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/DarkPlanksBlockSet.asset using Guid(908a3b988806741429c4bb6f84bf5fc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7152799a7580c71b1eb96929a26388de') in 0.0204315 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 36
+
+========================================================================
+Received Import Request.
+  Time since last request: 609.671669 seconds.
+  path: Assets/Builders/DarkPlanksWall.asset
+  artifactKey: Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanksWall.asset using Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '243f20496b75388c4d02c7e88387388b') in 0.0038644 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 16
+
+========================================================================
+Received Import Request.
+  Time since last request: 591.840411 seconds.
+  path: Assets/Builders/DarkPlanksWall.asset
+  artifactKey: Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanksWall.asset using Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'eecf2eac2437d9bcbf76b7def01639d1') in 0.0043059 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 16
+
+========================================================================
+Received Import Request.
+  Time since last request: 394.547279 seconds.
+  path: Assets/Builders/DarkPlanksWall.asset
+  artifactKey: Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanksWall.asset using Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '924d4d0c0655cad342a034e914e934ad') in 0.00324 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 16
+
+========================================================================
+Received Import Request.
+  Time since last request: 10.766392 seconds.
+  path: Assets/Builders/DarkPlanksWall.asset
+  artifactKey: Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanksWall.asset using Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a508535ab0fa322e21307ad9f0ff248d') in 0.0022205 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 16
+
+========================================================================
+Received Import Request.
+  Time since last request: 5.690234 seconds.
+  path: Assets/Builders/DarkPlanksWall.asset
+  artifactKey: Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanksWall.asset using Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c9057fec331994dadb0a9bdea0d54ff8') in 0.0020263 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 16
+
+========================================================================
+Received Import Request.
+  Time since last request: 4.242450 seconds.
+  path: Assets/Builders/DarkPlanksWall.asset
+  artifactKey: Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanksWall.asset using Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '832044f57d6209c3550df8d0d0cb06af') in 0.0020585 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 16
+
+========================================================================
+Received Import Request.
+  Time since last request: 713.893029 seconds.
+  path: Assets/Builders/DarkPlanksWall.asset
+  artifactKey: Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanksWall.asset using Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0ae7e9e14914fc1d9ae97b6d2846838e') in 0.0029928 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 16
+
+========================================================================
+Received Import Request.
+  Time since last request: 6.108887 seconds.
+  path: Assets/Builders/DarkPlanksWall.asset
+  artifactKey: Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanksWall.asset using Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a792cb269d180eaa21274984371314f6') in 0.001921 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 16
+
+========================================================================
+Received Import Request.
+  Time since last request: 472.566273 seconds.
+  path: Assets/Builders/DarkPlanksWall.asset
+  artifactKey: Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanksWall.asset using Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '9d16cccd16753a095485be74ae191687') in 0.0036089 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 16
+
+========================================================================
+Received Import Request.
+  Time since last request: 12.287261 seconds.
+  path: Assets/Builders/DarkPlanksWall.asset
+  artifactKey: Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanksWall.asset using Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '3c803990f41b6ee6eb337ffa05eeca80') in 0.0025117 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 23
+
+========================================================================
+Received Import Request.
+  Time since last request: 13.143882 seconds.
+  path: Assets/Builders/DarkPlanksWall.asset
+  artifactKey: Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanksWall.asset using Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6e06be83b85127ec5c42c70572825134') in 0.002381 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 23
+
+========================================================================
+Received Import Request.
+  Time since last request: 56.834821 seconds.
+  path: Assets/Builders/DarkPlanksWall.asset
+  artifactKey: Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanksWall.asset using Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '26a3e8524a52547f71b69d290c2579b3') in 0.0024447 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 23
+
+========================================================================
+Received Import Request.
+  Time since last request: 30.863953 seconds.
+  path: Assets/Builders/DarkPlanksWall.asset
+  artifactKey: Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanksWall.asset using Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c6b343d0f14a668511ccef27b9e8f470') in 0.0022833 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 23
+
+========================================================================
+Received Import Request.
+  Time since last request: 6.728832 seconds.
+  path: Assets/Builders/DarkPlanksWall.asset
+  artifactKey: Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanksWall.asset using Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'fcc3d51c149baf79666dfc72d32e291d') in 0.0023081 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 23
+
+========================================================================
+Received Import Request.
+  Time since last request: 12.270882 seconds.
+  path: Assets/Builders/DarkPlanksWall.asset
+  artifactKey: Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanksWall.asset using Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '3c1d47fbb1c44af1eb8de9e1f66e7c2c') in 0.0023979 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 23
+
+========================================================================
+Received Import Request.
+  Time since last request: 1371.167420 seconds.
+  path: Assets/Materials/DarkPlanksMaterial.mat
+  artifactKey: Guid(09d6f6fab58989a48b1e0f79d7f4a45e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/DarkPlanksMaterial.mat using Guid(09d6f6fab58989a48b1e0f79d7f4a45e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c098e97c03f58a81864583148ae8e599') in 0.2339573 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 280.968558 seconds.
+  path: Assets/Prefabs/DarkPlanks.prefab
+  artifactKey: Guid(8a049fb80205f87499617a067c89f474) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/DarkPlanks.prefab using Guid(8a049fb80205f87499617a067c89f474) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '016ff245e421647f234c05853cf1fc8b') in 0.0286512 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Prefabs/DarkPlanksSlope.prefab
+  artifactKey: Guid(fe20e8fdefb51394fadcaded10ee8f40) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/DarkPlanksSlope.prefab using Guid(fe20e8fdefb51394fadcaded10ee8f40) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7d48fa33e2c39fd65e12288de384a9c6') in 0.0148663 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Prefabs/DarkPlanksTWall.prefab
+  artifactKey: Guid(0eea02ed518717d49b5d6a4a282144de) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/DarkPlanksTWall.prefab using Guid(0eea02ed518717d49b5d6a4a282144de) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a330848708bfb56739212f70d4ac9373') in 0.0153494 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Prefabs/DarkPlanksWall.prefab
+  artifactKey: Guid(81b5ef0667bdb8949add22b59d0e565a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/DarkPlanksWall.prefab using Guid(81b5ef0667bdb8949add22b59d0e565a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e9f8c2dd26c28fe88f53b986143a2adc') in 0.014868 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0

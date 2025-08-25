@@ -1,0 +1,1552 @@
+Using pre-set license
+Built from '2023.2/staging' branch; Version is '2023.2.13f1 (70197a359f36) revision 7346554'; Using compiler version '193431935'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26100) 64bit Professional' Language: 'en' Physical Memory: 65295 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 1
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\2023.2.13f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker4
+-projectPath
+C:/01-dev/EcoMod/DarkwoodPlanks
+-logFile
+Logs/AssetImportWorker4.log
+-srvPort
+50289
+-job-worker-count
+11
+-background-job-worker-count
+8
+-asset-garbage-collectors
+1
+Successfully changed project path to: C:/01-dev/EcoMod/DarkwoodPlanks
+C:/01-dev/EcoMod/DarkwoodPlanks
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [58364] Host "[IP] 10.5.0.2 [Port] 0 [Flags] 2 [Guid] 4204696193 [EditorId] 4204696193 [Version] 1048832 [Id] WindowsEditor(7,Navaria-PC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined multi-casting on [225.0.0.222:54997]...
+Player connection [58364] Host "[IP] 10.5.0.2 [Port] 0 [Flags] 2 [Guid] 4204696193 [EditorId] 4204696193 [Version] 1048832 [Id] WindowsEditor(7,Navaria-PC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 11
+[Physics::Module] Initialized MultithreadedJobDispatcher with 11 workers.
+Library Redirect Path: Library/
+Refreshing native plugins compatible for Editor in 2.68 ms, found 8 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 2023.2.13f1 (70197a359f36)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/2023.2.13f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/01-dev/EcoMod/DarkwoodPlanks/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 4080 (ID=0x2704)
+    Vendor:   NVIDIA
+    VRAM:     16050 MB
+    Driver:   32.0.15.6094
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/2023.2.13f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/2023.2.13f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/2023.2.13f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56332
+Begin MonoManager ReloadAssembly
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/2023.2.13f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.002254 seconds.
+- Loaded All Assemblies, in  0.295 seconds
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+- Finished resetting the current domain, in  0.221 seconds
+Domain Reload Profiling: 513ms
+	BeginReloadAssembly (100ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (0ms)
+	RebuildCommonClasses (27ms)
+	RebuildNativeTypeToScriptingClass (9ms)
+	initialDomainReloadingComplete (37ms)
+	LoadAllAssembliesAndSetupDomain (120ms)
+		LoadAssemblies (99ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (118ms)
+			TypeCache.Refresh (117ms)
+				TypeCache.ScanAssembly (106ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (0ms)
+	FinalizeReload (221ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (178ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (7ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (4ms)
+			ProcessInitializeOnLoadAttributes (130ms)
+			ProcessInitializeOnLoadMethodAttributes (33ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+Begin MonoManager ReloadAssembly
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+C:\build\output\Unity-Technologies\mono\mono\metadata\icall.c:1842:
+Symbol file LoadedFromMemory doesn't match image C:\01-dev\EcoMod\DarkwoodPlanks\Library\PackageCache\com.unity.visualscripting@1.8.0\Editor\VisualScripting.Core\Dependencies\YamlDotNet\Unity.VisualScripting.YamlDotNet.dll
+Symbol file LoadedFromMemory doesn't match image C:\01-dev\EcoMod\DarkwoodPlanks\Library\PackageCache\com.unity.visualscripting@1.8.0\Editor\VisualScripting.Core\Dependencies\DotNetZip\Unity.VisualScripting.IonicZip.dll
+Symbol file LoadedFromMemory is not a mono symbol file
+- Loaded All Assemblies, in  0.769 seconds
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+Refreshing native plugins compatible for Editor in 1.46 ms, found 8 plugins.
+Native extension for WindowsStandalone target not found
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+TypeManager.Initialize took: 177ms
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.766 seconds
+Domain Reload Profiling: 1531ms
+	BeginReloadAssembly (237ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (3ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (22ms)
+	RebuildCommonClasses (25ms)
+	RebuildNativeTypeToScriptingClass (8ms)
+	initialDomainReloadingComplete (35ms)
+	LoadAllAssembliesAndSetupDomain (460ms)
+		LoadAssemblies (312ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (221ms)
+			TypeCache.Refresh (187ms)
+				TypeCache.ScanAssembly (173ms)
+			BuildScriptInfoCaches (26ms)
+			ResolveRequiredComponents (4ms)
+	FinalizeReload (766ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (628ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (2ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (48ms)
+			ProcessInitializeOnLoadAttributes (489ms)
+			ProcessInitializeOnLoadMethodAttributes (83ms)
+			AfterProcessingInitializeOnLoad (3ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (7ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Refreshing native plugins compatible for Editor in 2.88 ms, found 8 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 27 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6070 unused Assets / (1.4 MB). Loaded Objects now: 6588.
+Memory consumption went from 233.7 MB to 232.3 MB.
+Total: 7.327700 ms (FindLiveObjects: 0.707300 ms CreateObjectMapping: 0.603600 ms MarkObjects: 4.787300 ms  DeleteObjects: 1.228100 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 126847.967949 seconds.
+  path: Assets/Prefabs/TWall.prefab
+  artifactKey: Guid(0eea02ed518717d49b5d6a4a282144de) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/TWall.prefab using Guid(0eea02ed518717d49b5d6a4a282144de) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd200bf0c6790685689e26b6e89b9c1ef') in 0.084082 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 12
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.094455 seconds.
+  path: Assets/Prefabs/TWall.prefab
+  artifactKey: Guid(0eea02ed518717d49b5d6a4a282144de) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/TWall.prefab using Guid(0eea02ed518717d49b5d6a4a282144de) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '3e7de344fd8e8f9b41047dd4edf8fb38') in 0.0061124 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 12
+
+========================================================================
+Received Import Request.
+  Time since last request: 38.126697 seconds.
+  path: Assets/Scenes/DarkPlanks.unity
+  artifactKey: Guid(c9c44a6d0297aab4088759c35afbceba) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/DarkPlanks.unity using Guid(c9c44a6d0297aab4088759c35afbceba) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a6a00e1fb88da78b99158864c963c690') in 0.0006236 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 67.084098 seconds.
+  path: Assets/Prefabs/CornerWall.prefab
+  artifactKey: Guid(e8850d2006d3bc048afe3586d3cc6664) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/CornerWall.prefab using Guid(e8850d2006d3bc048afe3586d3cc6664) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '081e02748b40da4be9ffbbff71f95be3') in 0.0129582 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 34.274864 seconds.
+  path: Assets/Builders/DarkPlanksWall.asset
+  artifactKey: Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanksWall.asset using Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5a5cdec4c31a5cb000c2bcf6f3f634ce') in 0.0034738 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 34
+
+========================================================================
+Received Import Request.
+  Time since last request: 51894.124076 seconds.
+  path: Assets/Prefabs/Stairs.prefab
+  artifactKey: Guid(f30334220674304479f67765aaad47f5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Stairs.prefab using Guid(f30334220674304479f67765aaad47f5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1b3f0efe395237ebfc1dd42205c970f0') in 0.0203789 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 31.661622 seconds.
+  path: Assets/Library_Stairs.fbx
+  artifactKey: Guid(2cf33836ac8697b49987785ad1d131e7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Library_Stairs.fbx using Guid(2cf33836ac8697b49987785ad1d131e7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '17fd927e7ba4f7eefdaee10c1a8ef8e5') in 0.1464506 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 24
+
+========================================================================
+Received Import Request.
+  Time since last request: 42.864033 seconds.
+  path: Assets/Library_Stairs.fbx
+  artifactKey: Guid(2cf33836ac8697b49987785ad1d131e7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Library_Stairs.fbx using Guid(2cf33836ac8697b49987785ad1d131e7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1852122433d586be8497f4cfdbf5668b') in 0.0366097 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 24
+
+========================================================================
+Received Import Request.
+  Time since last request: 16.373788 seconds.
+  path: Assets/Models
+  artifactKey: Guid(5f62762e941f52c4fa3b3d9b4c83677b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models using Guid(5f62762e941f52c4fa3b3d9b4c83677b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f0436a2697a9469db8053364c7d6b3ad') in 0.0005022 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 7.992961 seconds.
+  path: Assets/Textures/Stairs_Planks_OverlayMix.png
+  artifactKey: Guid(c56e4526233eda14282a3cf01f179fe7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Stairs_Planks_OverlayMix.png using Guid(c56e4526233eda14282a3cf01f179fe7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6e2647f10c433d498c1f33c5dd7c2a4d') in 0.0282758 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 33.863109 seconds.
+  path: Assets/Prefabs/Stairs.prefab
+  artifactKey: Guid(f30334220674304479f67765aaad47f5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Stairs.prefab using Guid(f30334220674304479f67765aaad47f5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'eb93f4f7bc6836c33b1d4b3ae79a5822') in 0.019773 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 47
+
+========================================================================
+Received Import Request.
+  Time since last request: 17.055985 seconds.
+  path: Assets/Builders/NewBuilder.asset
+  artifactKey: Guid(5ba9c9d9411226641842b1209ae7dcae) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/NewBuilder.asset using Guid(5ba9c9d9411226641842b1209ae7dcae) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b44976b9610d76e83db3f907507c9124') in 0.0019327 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 18.295994 seconds.
+  path: Assets/Builders/DarkPlanksStairs.asset
+  artifactKey: Guid(5ba9c9d9411226641842b1209ae7dcae) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanksStairs.asset using Guid(5ba9c9d9411226641842b1209ae7dcae) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '11a4e6eadfa73edce3c2839a3d25e9bb') in 0.0008274 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 2.951804 seconds.
+  path: Assets/Materials/Stairs_Planks_OverlayMix.mat
+  artifactKey: Guid(96e6e8a2a00af434abd4b3cf81d01bc0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Stairs_Planks_OverlayMix.mat using Guid(96e6e8a2a00af434abd4b3cf81d01bc0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0ebf09091fb01396245184867baac3f7') in 0.0467926 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 56.935269 seconds.
+  path: Assets/DarkPlanksBlockSet.asset
+  artifactKey: Guid(908a3b988806741429c4bb6f84bf5fc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/DarkPlanksBlockSet.asset using Guid(908a3b988806741429c4bb6f84bf5fc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '73e69e3175c2a93d013f3cb07e2a7ecc') in 0.1305513 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 56
+
+========================================================================
+Received Import Request.
+  Time since last request: 3.158814 seconds.
+  path: Assets/Builders/DarkPlanksStairs.asset
+  artifactKey: Guid(5ba9c9d9411226641842b1209ae7dcae) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanksStairs.asset using Guid(5ba9c9d9411226641842b1209ae7dcae) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5b52b7f7e7da18deee818be977a7a280') in 0.00098 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 12.562978 seconds.
+  path: Assets/DarkPlanksBlockSet.asset
+  artifactKey: Guid(908a3b988806741429c4bb6f84bf5fc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/DarkPlanksBlockSet.asset using Guid(908a3b988806741429c4bb6f84bf5fc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1dfb4875ec7e5ffb9362a40eb974cbdf') in 0.005879 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 58
+
+========================================================================
+Received Import Request.
+  Time since last request: 5677.648583 seconds.
+  path: Assets/Models/Library_Stairs.fbx
+  artifactKey: Guid(2cf33836ac8697b49987785ad1d131e7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/Library_Stairs.fbx using Guid(2cf33836ac8697b49987785ad1d131e7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '137fc7c6a6f7e899bcb953b6dd5461fa') in 0.0819419 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 28
+
+========================================================================
+Received Import Request.
+  Time since last request: 29.771861 seconds.
+  path: Assets/Models/Cube.obj
+  artifactKey: Guid(14fb90564f6020d4b8a4901e16b9edb0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/Cube.obj using Guid(14fb90564f6020d4b8a4901e16b9edb0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '13427ca955b899b1b68ea0cc2a9d297e') in 0.0251749 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 631.572856 seconds.
+  path: Assets/Prefabs/Stairs.prefab
+  artifactKey: Guid(f30334220674304479f67765aaad47f5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Stairs.prefab using Guid(f30334220674304479f67765aaad47f5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0b650d098bc8dcd1088e54de90a6350a') in 0.0221653 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 55
+
+========================================================================
+Received Import Request.
+  Time since last request: 1044.833604 seconds.
+  path: Assets/Builders/DarkPlanksStairs.asset
+  artifactKey: Guid(5ba9c9d9411226641842b1209ae7dcae) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanksStairs.asset using Guid(5ba9c9d9411226641842b1209ae7dcae) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'bcce635e01bf8fcdb804acdf7690fb5e') in 0.0056872 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 29
+
+========================================================================
+Received Import Request.
+  Time since last request: 372.986857 seconds.
+  path: Assets/Prefabs/Stairs.prefab
+  artifactKey: Guid(f30334220674304479f67765aaad47f5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Stairs.prefab using Guid(f30334220674304479f67765aaad47f5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '02c86cc4c2cd253a0630b4403997dfea') in 0.0252483 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 55
+
+========================================================================
+Received Import Request.
+  Time since last request: 1623.381603 seconds.
+  path: Assets/Prefabs/Stairs.prefab
+  artifactKey: Guid(f30334220674304479f67765aaad47f5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Stairs.prefab using Guid(f30334220674304479f67765aaad47f5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0b0b8a3221d077eb2bd6729159d848b6') in 0.0101897 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 56
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.518315 seconds.
+  path: Assets/Materials/Stairs_Planks_OverlayMix.mat
+  artifactKey: Guid(96e6e8a2a00af434abd4b3cf81d01bc0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Stairs_Planks_OverlayMix.mat using Guid(96e6e8a2a00af434abd4b3cf81d01bc0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd2b13f57f7338a339f01a18c554be6cf') in 0.0307442 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 2.740819 seconds.
+  path: Assets/Prefabs/Stairs.prefab
+  artifactKey: Guid(f30334220674304479f67765aaad47f5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Stairs.prefab using Guid(f30334220674304479f67765aaad47f5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd14555da2edb8616a0a4355e81775384') in 0.0112852 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 56
+
+========================================================================
+Received Import Request.
+  Time since last request: 3.978280 seconds.
+  path: Assets/Prefabs/Stairs.prefab
+  artifactKey: Guid(f30334220674304479f67765aaad47f5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Stairs.prefab using Guid(f30334220674304479f67765aaad47f5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd7a6d1334b78dafb6ee9191fdd141ddd') in 0.0079035 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 57
+
+========================================================================
+Received Import Request.
+  Time since last request: 75.643078 seconds.
+  path: Assets/Models/Library_Stairs 1.fbx
+  artifactKey: Guid(403d30497805d0340bd120b8426c2006) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/Library_Stairs 1.fbx using Guid(403d30497805d0340bd120b8426c2006) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c4b3d9c49cd642505abf8c69db8598ce') in 0.09065 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 28
+
+========================================================================
+Received Import Request.
+  Time since last request: 7742.438167 seconds.
+  path: Assets/Textures/Library_Stairs_DefaultMaterial_Metallic.png
+  artifactKey: Guid(849a77b98bd643e458d17b08449d9a09) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Library_Stairs_DefaultMaterial_Metallic.png using Guid(849a77b98bd643e458d17b08449d9a09) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8f2da2f8595bd865b319604ee8b763f8') in 0.0193267 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 25.496858 seconds.
+  path: Assets/Textures/Library_Stairs_DefaultMaterial_Normal.png
+  artifactKey: Guid(78b9fab6ecac2744fbc4ea3b0ed89239) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Library_Stairs_DefaultMaterial_Normal.png using Guid(78b9fab6ecac2744fbc4ea3b0ed89239) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a3c79eb3ef2eac0557cf4aee706c738b') in 0.0140893 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 9.252565 seconds.
+  path: Assets/Textures/Library_Stairs_DefaultMaterial_Roughness.png
+  artifactKey: Guid(75841be54582a7443882251fea29b9af) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Library_Stairs_DefaultMaterial_Roughness.png using Guid(75841be54582a7443882251fea29b9af) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '114fab3d406078c5da11a9f8e89d420e') in 0.010151 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 12.503397 seconds.
+  path: Assets/Textures/internal_ground_ao_texture.jpeg
+  artifactKey: Guid(fd69a1bfac104dc43a8cfe65c6b66c9d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/internal_ground_ao_texture.jpeg using Guid(fd69a1bfac104dc43a8cfe65c6b66c9d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '87c562710928ae1670fa20c42e345c9d') in 0.0094645 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 95.801904 seconds.
+  path: Assets/Prefabs/Library_Stairs.prefab
+  artifactKey: Guid(308ad1b4da908754ea26b39ad062f6fe) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Library_Stairs.prefab using Guid(308ad1b4da908754ea26b39ad062f6fe) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7be08d00189b84806d5715c63badc133') in 0.0174622 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 57
+
+========================================================================
+Received Import Request.
+  Time since last request: 44.398186 seconds.
+  path: Assets/Prefabs/Stairs.prefab
+  artifactKey: Guid(308ad1b4da908754ea26b39ad062f6fe) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Stairs.prefab using Guid(308ad1b4da908754ea26b39ad062f6fe) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '73c5408fb682b605e0268b0710831039') in 0.0094643 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 57
+
+========================================================================
+Received Import Request.
+  Time since last request: 4.571954 seconds.
+  path: Assets/Prefabs/Stairs.prefab
+  artifactKey: Guid(308ad1b4da908754ea26b39ad062f6fe) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Stairs.prefab using Guid(308ad1b4da908754ea26b39ad062f6fe) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '55de884cbfe54ac4698cc0dc857486b3') in 0.0253316 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 58
+
+========================================================================
+Received Import Request.
+  Time since last request: 5.815570 seconds.
+  path: Assets/Prefabs/Stairs.prefab
+  artifactKey: Guid(308ad1b4da908754ea26b39ad062f6fe) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Stairs.prefab using Guid(308ad1b4da908754ea26b39ad062f6fe) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b4de66700bc11fa412e24e293249469b') in 0.0171905 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 59
+
+========================================================================
+Received Import Request.
+  Time since last request: 736.854664 seconds.
+  path: Assets/Prefabs/Stairs.prefab
+  artifactKey: Guid(308ad1b4da908754ea26b39ad062f6fe) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Stairs.prefab using Guid(308ad1b4da908754ea26b39ad062f6fe) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '30bc375045980080af75532cabc5dd59') in 0.0474762 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 59
+
+========================================================================
+Received Import Request.
+  Time since last request: 12022.936771 seconds.
+  path: Assets/Prefabs/Stairs.prefab
+  artifactKey: Guid(308ad1b4da908754ea26b39ad062f6fe) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Stairs.prefab using Guid(308ad1b4da908754ea26b39ad062f6fe) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1ed92de5feb79f6cb56782b430db3e99') in 0.0722991 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 59
+
+========================================================================
+Received Import Request.
+  Time since last request: 1083.378809 seconds.
+  path: Assets/Textures/Library_Stairs_DefaultMaterial_BaseColor.png
+  artifactKey: Guid(c61adffbeeb9d994d99d8d2adac68fa6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Library_Stairs_DefaultMaterial_BaseColor.png using Guid(c61adffbeeb9d994d99d8d2adac68fa6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '9bde4b6aba2417f76413c4a99b3b769a') in 0.016773 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 44.481368 seconds.
+  path: Assets/Prefabs/Stairs.prefab
+  artifactKey: Guid(308ad1b4da908754ea26b39ad062f6fe) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Stairs.prefab using Guid(308ad1b4da908754ea26b39ad062f6fe) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a3c049239ea4a4250cf5ffaf27c88eb2') in 0.0263034 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 59
+
+========================================================================
+Received Import Request.
+  Time since last request: 8729.786088 seconds.
+  path: Assets/Stairs.fbx
+  artifactKey: Guid(87ead89c44b18eb43bb34c5132c3caac) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Stairs.fbx using Guid(87ead89c44b18eb43bb34c5132c3caac) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c6d91beba7acf39a5de6c68f46c7aa20') in 0.0375272 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 231.117325 seconds.
+  path: Assets/Textures/Stairs_BlackFrames_K8.png
+  artifactKey: Guid(7f8d4c32adc8c47438728e78ef8129b2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Stairs_BlackFrames_K8.png using Guid(7f8d4c32adc8c47438728e78ef8129b2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '747f76bdb1ca7c73f78e5c92b5cef080') in 0.0186231 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 10.770620 seconds.
+  path: Assets/Textures/Stairs_BlackFrames_K16.png
+  artifactKey: Guid(04e276baebeda41498b033f2d261a25f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Stairs_BlackFrames_K16.png using Guid(04e276baebeda41498b033f2d261a25f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b7bea93f87ee5985c2662308e169595b') in 0.0101573 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 129.780812 seconds.
+  path: Assets/Textures/Stairs_WoodSteps_BlackStructure_conservative.png
+  artifactKey: Guid(b1d8a7d28886f3241b0a6247c2db9ac1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Stairs_WoodSteps_BlackStructure_conservative.png using Guid(b1d8a7d28886f3241b0a6247c2db9ac1) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1c253e6a0f9ac6dc0ad318ba6b58ce84') in 0.0191673 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 342.504646 seconds.
+  path: Assets/Textures/Wooden_Staircase_Blue_0821021542_texture.png
+  artifactKey: Guid(3947ee7de365a854bacd42ea0c3c518c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Wooden_Staircase_Blue_0821021542_texture.png using Guid(3947ee7de365a854bacd42ea0c3c518c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '22e5d81bb64c22bf7b0c347a8335dfae') in 0.0230275 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 262.125828 seconds.
+  path: Assets/Textures/Stairs_BaseColor_generous.png
+  artifactKey: Guid(d6ef3852f42da024b96c37532bcbfd15) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Stairs_BaseColor_generous.png using Guid(d6ef3852f42da024b96c37532bcbfd15) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6849def9a6b8a2b809dc91b6e32b7482') in 0.0181335 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 135.287554 seconds.
+  path: Assets/Wooden_Staircase_Blue_0821021542_texture.fbx
+  artifactKey: Guid(71075f6bc5e4dae4abe049658882829a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Wooden_Staircase_Blue_0821021542_texture.fbx using Guid(71075f6bc5e4dae4abe049658882829a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c9d7332af7fb67b0e5eaa8334483981c') in 0.0374514 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 44.050373 seconds.
+  path: Assets/Textures/Stairs_BaseColor_A_soft.png
+  artifactKey: Guid(65bf5d13b9e1b0b4193c2eb294c90f8b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Stairs_BaseColor_A_soft.png using Guid(65bf5d13b9e1b0b4193c2eb294c90f8b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8b64f323b86cedb9306f6c80ee34351d') in 0.0161634 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 20.233104 seconds.
+  path: Assets/Textures/Stairs_BaseColor_C_strict.png
+  artifactKey: Guid(ea80211cf62b1c641966003ebdb6eeb1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Stairs_BaseColor_C_strict.png using Guid(ea80211cf62b1c641966003ebdb6eeb1) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '09039eb4ca670eebf29e12421efb626b') in 0.0195219 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 3482.508631 seconds.
+  path: Assets/Stairs test.fbx
+  artifactKey: Guid(e94a87af04e6d2d46ac301c3e960505d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Stairs test.fbx using Guid(e94a87af04e6d2d46ac301c3e960505d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6fca10ac92403be9dcc3cfc8489f0aee') in 0.0477792 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 13
+
+========================================================================
+Received Import Request.
+  Time since last request: 137.992686 seconds.
+  path: Assets/Prefabs/Stairs.prefab
+  artifactKey: Guid(308ad1b4da908754ea26b39ad062f6fe) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Stairs.prefab using Guid(308ad1b4da908754ea26b39ad062f6fe) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b338d761ccd63df40a99ebb4d9faf0fd') in 0.0240679 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 75
+
+========================================================================
+Received Import Request.
+  Time since last request: 14.726782 seconds.
+  path: Assets/Prefabs/Stairs test.prefab
+  artifactKey: Guid(944b6172cd0a499478c28971a8c828e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Stairs test.prefab using Guid(944b6172cd0a499478c28971a8c828e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8aef2d8059b34ae61606d1468860f367') in 0.0157125 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 20
+
+========================================================================
+Received Import Request.
+  Time since last request: 13.180693 seconds.
+  path: Assets/Prefabs/Stairs test.prefab
+  artifactKey: Guid(944b6172cd0a499478c28971a8c828e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Stairs test.prefab using Guid(944b6172cd0a499478c28971a8c828e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '45da0d7f6650bfcfaf12a9435b53207a') in 0.010239 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 20
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.669738 seconds.
+  path: Assets/Prefabs/Stairs test.prefab
+  artifactKey: Guid(944b6172cd0a499478c28971a8c828e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Stairs test.prefab using Guid(944b6172cd0a499478c28971a8c828e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7700f57c26dddd9ec2659794611d2c72') in 0.0128303 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 20
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.743674 seconds.
+  path: Assets/Prefabs/Stairs test.prefab
+  artifactKey: Guid(944b6172cd0a499478c28971a8c828e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Stairs test.prefab using Guid(944b6172cd0a499478c28971a8c828e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '9a5e623a66e27e2dab589b3a0cdad14c') in 0.020682 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 20
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.713666 seconds.
+  path: Assets/Prefabs/Stairs test.prefab
+  artifactKey: Guid(944b6172cd0a499478c28971a8c828e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Stairs test.prefab using Guid(944b6172cd0a499478c28971a8c828e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '20d27b13c2c083e81a8eff9734295b8f') in 0.0272027 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 20
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.700311 seconds.
+  path: Assets/Prefabs/Stairs test.prefab
+  artifactKey: Guid(944b6172cd0a499478c28971a8c828e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Stairs test.prefab using Guid(944b6172cd0a499478c28971a8c828e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f68b90ae2ca15225072e34cea16536c3') in 0.0157867 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 20
+
+========================================================================
+Received Import Request.
+  Time since last request: 15.230878 seconds.
+  path: Assets/Prefabs/Stairs test.prefab
+  artifactKey: Guid(944b6172cd0a499478c28971a8c828e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Stairs test.prefab using Guid(944b6172cd0a499478c28971a8c828e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd32b6cca69ade08b954c8858b8ab460d') in 0.0110618 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 21
+
+========================================================================
+Received Import Request.
+  Time since last request: 43.516409 seconds.
+  path: Assets/Models/Stairs test.fbx
+  artifactKey: Guid(e94a87af04e6d2d46ac301c3e960505d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/Stairs test.fbx using Guid(e94a87af04e6d2d46ac301c3e960505d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '056c0cc330b382ca11811365bea2106b') in 0.0741689 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 13
+
+========================================================================
+Received Import Request.
+  Time since last request: 6.215070 seconds.
+  path: Assets/Prefabs/Stairs test.prefab
+  artifactKey: Guid(944b6172cd0a499478c28971a8c828e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Stairs test.prefab using Guid(944b6172cd0a499478c28971a8c828e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '718115918f897e92eaed98116a1b7c15') in 0.0083638 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 21
+
+========================================================================
+Received Import Request.
+  Time since last request: 115.208947 seconds.
+  path: Assets/Materials/DarkPlanksTexture.mat
+  artifactKey: Guid(10de4d89dbf9a0d46a7076e44a965d7b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/DarkPlanksTexture.mat using Guid(10de4d89dbf9a0d46a7076e44a965d7b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e10c63896894814a6dedcccd92a63c56') in 0.0347678 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Materials/Stairs_BlackFrames_K8.mat
+  artifactKey: Guid(061d146871b333b4b9f77b10e9ec6fbc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Stairs_BlackFrames_K8.mat using Guid(061d146871b333b4b9f77b10e9ec6fbc) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'af6f5ac6debdfc7ccc70b2babdf0cdbb') in 0.0050592 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Materials/Stairs_BlackFrames_K16.mat
+  artifactKey: Guid(ae620fa698c68d549ae7af02f1f66aa0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Stairs_BlackFrames_K16.mat using Guid(ae620fa698c68d549ae7af02f1f66aa0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '76e836869847ff0ebe4597be8fd85900') in 0.0049984 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000121 seconds.
+  path: Assets/Materials/Stairs_BaseColor_A_soft.mat
+  artifactKey: Guid(5d767a0c3e1c65145813327646d95c32) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Stairs_BaseColor_A_soft.mat using Guid(5d767a0c3e1c65145813327646d95c32) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ad4090b8ddd2a0e122020716ddbca78e') in 0.0056289 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Materials/Library_Stairs_DefaultMaterial_Metallic.mat
+  artifactKey: Guid(2affe92854eea644ab2fcdc01472868d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Library_Stairs_DefaultMaterial_Metallic.mat using Guid(2affe92854eea644ab2fcdc01472868d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd4842447ea60489854e16f7a37f24b03') in 0.0071824 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Materials/Library_Stairs_DefaultMaterial_Normal.mat
+  artifactKey: Guid(f8fa231e8996ac844a85bd3ecfcd222c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Library_Stairs_DefaultMaterial_Normal.mat using Guid(f8fa231e8996ac844a85bd3ecfcd222c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8008d86b3d8040261b6def4060346c57') in 0.0055742 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Materials/Stairs_BaseColor_C_strict.mat
+  artifactKey: Guid(4f966cfc9666c4c4e9d88e66017ae875) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Stairs_BaseColor_C_strict.mat using Guid(4f966cfc9666c4c4e9d88e66017ae875) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '89e81f16c4e6f380fcc6ac6c5d7a3fd5') in 0.0047674 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Materials/Wooden_Staircase_Blue_0821021542_texture.mat
+  artifactKey: Guid(9c67180632d0a9d408532431745e9c41) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Wooden_Staircase_Blue_0821021542_texture.mat using Guid(9c67180632d0a9d408532431745e9c41) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f564bf8541e69fd2807b0ba1b627996d') in 0.0175608 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Materials/Stairs_WoodSteps_BlackStructure_conservative.mat
+  artifactKey: Guid(ac5b47f06d6fa7b4dae70e46a48ffa07) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Stairs_WoodSteps_BlackStructure_conservative.mat using Guid(ac5b47f06d6fa7b4dae70e46a48ffa07) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '463789f321fde3670829c54e822673d9') in 0.0164455 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Materials/Library_Stairs_DefaultMaterial_Roughness.mat
+  artifactKey: Guid(f60ad525f57e27b47b670ddfef3e727e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Library_Stairs_DefaultMaterial_Roughness.mat using Guid(f60ad525f57e27b47b670ddfef3e727e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ffec95cfb50eb422fa841b6bead65114') in 0.0162218 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 21.644825 seconds.
+  path: Assets/DarkPlanksBlockSet.asset
+  artifactKey: Guid(908a3b988806741429c4bb6f84bf5fc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/DarkPlanksBlockSet.asset using Guid(908a3b988806741429c4bb6f84bf5fc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7902a0f8880ad893c342f512639f925a') in 0.0636188 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 65
+
+========================================================================
+Received Import Request.
+  Time since last request: 29.583030 seconds.
+  path: Assets/Prefabs/Stairs test.prefab
+  artifactKey: Guid(944b6172cd0a499478c28971a8c828e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Stairs test.prefab using Guid(944b6172cd0a499478c28971a8c828e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1eeeb5769f48c4d14ce9a2ce06102247') in 0.0199681 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 21
+
+========================================================================
+Received Import Request.
+  Time since last request: 2914.204534 seconds.
+  path: Assets/Prefabs/Stairs test.prefab
+  artifactKey: Guid(944b6172cd0a499478c28971a8c828e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Stairs test.prefab using Guid(944b6172cd0a499478c28971a8c828e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '167c2e5c8a2a059c5ba7eacfcfa95f7b') in 0.026106 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 21
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.707745 seconds.
+  path: Assets/Prefabs/Stairs test.prefab
+  artifactKey: Guid(944b6172cd0a499478c28971a8c828e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Stairs test.prefab using Guid(944b6172cd0a499478c28971a8c828e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'cd7d082c5f90cbd3ee915699c2da4bc6') in 0.0118338 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 21
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.704424 seconds.
+  path: Assets/Builders/DarkPlanks.asset
+  artifactKey: Guid(3475a7409ebb56943bca1f7a38735051) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanks.asset using Guid(3475a7409ebb56943bca1f7a38735051) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '65e73cf67dc1d4397a8dff5a7301d16d') in 0.0019819 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.005082 seconds.
+  path: Assets/Builders/DarkPlanksStairs.asset
+  artifactKey: Guid(5ba9c9d9411226641842b1209ae7dcae) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanksStairs.asset using Guid(5ba9c9d9411226641842b1209ae7dcae) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1ea9a3188d52e7ff9af63c81592f88ae') in 0.0013894 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 32.794457 seconds.
+  path: Assets/Library_Stairs - Copy.obj
+  artifactKey: Guid(b4be12485961b1545828a39f4a47d5e9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Library_Stairs - Copy.obj using Guid(b4be12485961b1545828a39f4a47d5e9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a288387a25141f96258c223a6afac944') in 0.1320742 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 28
+
+========================================================================
+Received Import Request.
+  Time since last request: 103.111547 seconds.
+  path: Assets/Stairs.fbx
+  artifactKey: Guid(87ead89c44b18eb43bb34c5132c3caac) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Stairs.fbx using Guid(87ead89c44b18eb43bb34c5132c3caac) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4bdebeff155a5a67b9eb018d235445bd') in 0.0222244 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 5.498806 seconds.
+  path: Assets/Prefabs/Stairs.prefab
+  artifactKey: Guid(308ad1b4da908754ea26b39ad062f6fe) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Stairs.prefab using Guid(308ad1b4da908754ea26b39ad062f6fe) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '81c7fe7178c34d5f5d6c0575417d7ca7') in 0.0137 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 17
+
+========================================================================
+Received Import Request.
+  Time since last request: 66.859636 seconds.
+  path: Assets/DarkPlanksBlockSet.asset
+  artifactKey: Guid(908a3b988806741429c4bb6f84bf5fc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/DarkPlanksBlockSet.asset using Guid(908a3b988806741429c4bb6f84bf5fc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2a0687a7b78e9e86fbfb4a9e3165d60a') in 0.0208946 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 65
+
+========================================================================
+Received Import Request.
+  Time since last request: 46.627303 seconds.
+  path: Assets/Builders/DarkPlanksStairs.asset
+  artifactKey: Guid(5ba9c9d9411226641842b1209ae7dcae) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanksStairs.asset using Guid(5ba9c9d9411226641842b1209ae7dcae) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '928aab749ef2ec02bd55d792c6bfc4e1') in 0.0021777 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 18.144125 seconds.
+  path: Assets/Rustic_Vine_Ladder_0820224956_texture.fbx
+  artifactKey: Guid(2cc9aec35fb923e4caa392a24c51aacf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Rustic_Vine_Ladder_0820224956_texture.fbx using Guid(2cc9aec35fb923e4caa392a24c51aacf) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '69b97d242b5a937be9fa0cf8b69c210a') in 0.0192159 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 85.158340 seconds.
+  path: Assets/Textures/Rustic_Vine_Ladder_0820224956_texture.png
+  artifactKey: Guid(40735c16e4724ef4883af76db34b9a90) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Rustic_Vine_Ladder_0820224956_texture.png using Guid(40735c16e4724ef4883af76db34b9a90) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '16ea8dd383fe281808dd8d3e9df2cfcd') in 0.0280832 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 9.080823 seconds.
+  path: Assets/Rustic_Vine_Ladder_0820224956_texture.fbx
+  artifactKey: Guid(2cc9aec35fb923e4caa392a24c51aacf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Rustic_Vine_Ladder_0820224956_texture.fbx using Guid(2cc9aec35fb923e4caa392a24c51aacf) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5067947b7c3962e7509c94a2124445cf') in 0.0181013 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 2726.410345 seconds.
+  path: Assets/Prefabs/Ladder.prefab
+  artifactKey: Guid(b59d809a593496648bb14506a42707fa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Ladder.prefab using Guid(b59d809a593496648bb14506a42707fa) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7a5e8eac7976de93f2f3bae01231510b') in 0.0166995 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 18
+
+========================================================================
+Received Import Request.
+  Time since last request: 33.464573 seconds.
+  path: Assets/Textures/Rustic_Vine_Ladder_0820224956_texture.png
+  artifactKey: Guid(40735c16e4724ef4883af76db34b9a90) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Rustic_Vine_Ladder_0820224956_texture.png using Guid(40735c16e4724ef4883af76db34b9a90) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '715d00d4627f0298ef8342747e36522e') in 0.015093 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 13.403822 seconds.
+  path: Assets/Prefabs/Ladder.prefab
+  artifactKey: Guid(b59d809a593496648bb14506a42707fa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Ladder.prefab using Guid(b59d809a593496648bb14506a42707fa) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ce76cf943ccdb3ba5e1632998cf172b5') in 0.0129103 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 18
+
+========================================================================
+Received Import Request.
+  Time since last request: 11.719915 seconds.
+  path: Assets/Builders/NewBuilder.asset
+  artifactKey: Guid(d97efcc1abbacf04483fef4ab3ede930) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/NewBuilder.asset using Guid(d97efcc1abbacf04483fef4ab3ede930) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7fc1691750b918211c312ca1f3c1ae17') in 0.001015 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 5.496116 seconds.
+  path: Assets/Builders/Ladder.asset
+  artifactKey: Guid(d97efcc1abbacf04483fef4ab3ede930) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/Ladder.asset using Guid(d97efcc1abbacf04483fef4ab3ede930) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ea1385416435ea555bc6678db95ef707') in 0.0008134 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 72.006009 seconds.
+  path: Assets/DarkPlanksBlockSet.asset
+  artifactKey: Guid(908a3b988806741429c4bb6f84bf5fc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/DarkPlanksBlockSet.asset using Guid(908a3b988806741429c4bb6f84bf5fc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ee388916dea755804ed86afceb5f8300') in 0.0075862 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 72
+
+========================================================================
+Received Import Request.
+  Time since last request: 13.881343 seconds.
+  path: Assets/Prefabs/Ladder.prefab
+  artifactKey: Guid(b59d809a593496648bb14506a42707fa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Ladder.prefab using Guid(b59d809a593496648bb14506a42707fa) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd99ed72bf39a2a2a3aca3c07c5523bfe') in 0.0268608 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 18
+
+========================================================================
+Received Import Request.
+  Time since last request: 6.654167 seconds.
+  path: Assets/Builders/Ladder.asset
+  artifactKey: Guid(d97efcc1abbacf04483fef4ab3ede930) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/Ladder.asset using Guid(d97efcc1abbacf04483fef4ab3ede930) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '449778b9c86c5b2e32d40383dd720123') in 0.0016587 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 1969.254217 seconds.
+  path: Assets/Stairs at scale.fbx
+  artifactKey: Guid(1b39ac4403849a941965b126b9e3071e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Stairs at scale.fbx using Guid(1b39ac4403849a941965b126b9e3071e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a851b9e63fed764903b6d9e392703292') in 0.0232389 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 81.472665 seconds.
+  path: Assets/Stairs at scale.fbx
+  artifactKey: Guid(1b39ac4403849a941965b126b9e3071e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Stairs at scale.fbx using Guid(1b39ac4403849a941965b126b9e3071e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4daaecf06be8fb04c45b3dc6897b5bcd') in 0.0183109 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 365.387938 seconds.
+  path: Assets/Ladder at scale.fbx
+  artifactKey: Guid(083312f92a09e1b48af49ff14dd61e1f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Ladder at scale.fbx using Guid(083312f92a09e1b48af49ff14dd61e1f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '70c1c20bfd224086f5454f82178a5d12') in 0.0230807 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 140.115979 seconds.
+  path: Assets/Ladder at scale - test.fbx
+  artifactKey: Guid(be469508cb9bf6e4a90996680e7e2fed) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Ladder at scale - test.fbx using Guid(be469508cb9bf6e4a90996680e7e2fed) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '10cec432abaef8f8b6a48b68d8410ac0') in 0.0190158 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 29.976958 seconds.
+  path: Assets/Prefabs/Ladder.prefab
+  artifactKey: Guid(b59d809a593496648bb14506a42707fa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Ladder.prefab using Guid(b59d809a593496648bb14506a42707fa) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c13ea28e5d972589b137c4666bbf26ec') in 0.0008685 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 4.703606 seconds.
+  path: Assets/Prefabs/Ladder at scale.prefab
+  artifactKey: Guid(d0bf4db6668a3bd4eaa22b1694e2682a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Ladder at scale.prefab using Guid(d0bf4db6668a3bd4eaa22b1694e2682a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '58491757c6ac5e781179712caa7ae8a1') in 0.0181606 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 17
+
+========================================================================
+Received Import Request.
+  Time since last request: 51.211479 seconds.
+  path: Assets/Materials/Rustic_Vine_Ladder_0820224956_texture.mat
+  artifactKey: Guid(f78b63d7bb6440b42a599a6fbe6e1f97) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Rustic_Vine_Ladder_0820224956_texture.mat using Guid(f78b63d7bb6440b42a599a6fbe6e1f97) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '899ac70a2fe9f360c1f426af950374ad') in 0.0137431 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 48.245008 seconds.
+  path: Assets/Prefabs/Stairs.prefab
+  artifactKey: Guid(308ad1b4da908754ea26b39ad062f6fe) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Stairs.prefab using Guid(308ad1b4da908754ea26b39ad062f6fe) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '16b27492da753f67d336d00b93ae0b96') in 0.0363474 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 16
+
+========================================================================
+Received Import Request.
+  Time since last request: 15.753173 seconds.
+  path: Assets/Textures/Leaves_Wood_Mix_Overlay_25.png
+  artifactKey: Guid(30cb11c79c4beda42a1affcf7946ddcf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Leaves_Wood_Mix_Overlay_25.png using Guid(30cb11c79c4beda42a1affcf7946ddcf) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4ab046924d3f6c14588f225815e19cc0') in 0.0148701 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 12.461030 seconds.
+  path: Assets/Textures/Leaves_Wood_Mix_Overlay_35.png
+  artifactKey: Guid(2956661f10d90484aa3e59ecd139c39d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Leaves_Wood_Mix_Overlay_35.png using Guid(2956661f10d90484aa3e59ecd139c39d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '885447f0e47be1327dfbbfa9d843be2e') in 0.0128555 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 28.355754 seconds.
+  path: Assets/Textures/Leaves_WoodEffect_60.png
+  artifactKey: Guid(abf71290b88a9fb4791f6daef17f64b2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Leaves_WoodEffect_60.png using Guid(abf71290b88a9fb4791f6daef17f64b2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7d5ade49a0838b17c3a4b3c830b3e044') in 0.0157765 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 10.611032 seconds.
+  path: Assets/Prefabs/Ladder at scale.prefab
+  artifactKey: Guid(d0bf4db6668a3bd4eaa22b1694e2682a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Ladder at scale.prefab using Guid(d0bf4db6668a3bd4eaa22b1694e2682a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ed002b9157821db710113bfcfca16fd6') in 0.006743 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 16
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.180308 seconds.
+  path: Assets/Materials/Leaves_Wood_Mix_Overlay_25.mat
+  artifactKey: Guid(20579f4ac2070214cb973dad2d05bf4c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Leaves_Wood_Mix_Overlay_25.mat using Guid(20579f4ac2070214cb973dad2d05bf4c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '321387895d01fca624d37ec36742f807') in 0.0145808 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/Materials/Rustic_Vine_Ladder_0820224956_texture.mat
+  artifactKey: Guid(f78b63d7bb6440b42a599a6fbe6e1f97) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Rustic_Vine_Ladder_0820224956_texture.mat using Guid(f78b63d7bb6440b42a599a6fbe6e1f97) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b001710bf6afdf869def69f8c305af56') in 0.0055351 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Materials/Leaves_WoodEffect_60.mat
+  artifactKey: Guid(f102d49ae38443e4fac4090066dea694) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Leaves_WoodEffect_60.mat using Guid(f102d49ae38443e4fac4090066dea694) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0b6d4a1911c7b38a783d408fa1951224') in 0.0071654 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 26.214970 seconds.
+  path: Assets/Prefabs/Ladder at scale.prefab
+  artifactKey: Guid(d0bf4db6668a3bd4eaa22b1694e2682a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Ladder at scale.prefab using Guid(d0bf4db6668a3bd4eaa22b1694e2682a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '9a3db736678b4ce77d01564c5ae93e3a') in 0.006677 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 8.049962 seconds.
+  path: Assets/Prefabs/Ladder at scale.prefab
+  artifactKey: Guid(d0bf4db6668a3bd4eaa22b1694e2682a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Ladder at scale.prefab using Guid(d0bf4db6668a3bd4eaa22b1694e2682a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '607b763b9457042424741fb72108e89d') in 0.007223 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 130.982500 seconds.
+  path: Assets/Prefabs/Stairs.prefab
+  artifactKey: Guid(308ad1b4da908754ea26b39ad062f6fe) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Stairs.prefab using Guid(308ad1b4da908754ea26b39ad062f6fe) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6cad9c0e81dcc881d7e0cf867a3695ef') in 0.0082012 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 17
+
+========================================================================
+Received Import Request.
+  Time since last request: 16.884661 seconds.
+  path: Assets/Prefabs/Ladder at scale.prefab
+  artifactKey: Guid(d0bf4db6668a3bd4eaa22b1694e2682a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Ladder at scale.prefab using Guid(d0bf4db6668a3bd4eaa22b1694e2682a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '375f742874062d1451eee91967dbabc3') in 0.0071233 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 39.263477 seconds.
+  path: Assets/DarkPlanksBlockSet.asset
+  artifactKey: Guid(908a3b988806741429c4bb6f84bf5fc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/DarkPlanksBlockSet.asset using Guid(908a3b988806741429c4bb6f84bf5fc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '148e4e135a0e43c67f16bf7e6dc37748') in 0.0132342 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 74
+
+========================================================================
+Received Import Request.
+  Time since last request: 313.858547 seconds.
+  path: Assets/Models/Ladder at scale.fbx
+  artifactKey: Guid(083312f92a09e1b48af49ff14dd61e1f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/Ladder at scale.fbx using Guid(083312f92a09e1b48af49ff14dd61e1f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4aff2427a035a82966af3c9b6e78e0b0') in 0.0386305 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 18.277729 seconds.
+  path: Assets/Models/Ladder at scale.fbx
+  artifactKey: Guid(083312f92a09e1b48af49ff14dd61e1f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/Ladder at scale.fbx using Guid(083312f92a09e1b48af49ff14dd61e1f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4feb01aea3d9b2f29bcee3bde34bc796') in 0.020508 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 40.261371 seconds.
+  path: Assets/Models/Stairs at scale.fbx
+  artifactKey: Guid(1b39ac4403849a941965b126b9e3071e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/Stairs at scale.fbx using Guid(1b39ac4403849a941965b126b9e3071e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '11a72ffdf0c048a67ea60d1b3bfe1c1e') in 0.0140881 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 34.523821 seconds.
+  path: Assets/Prefabs/Ladder at scale.prefab
+  artifactKey: Guid(d0bf4db6668a3bd4eaa22b1694e2682a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Ladder at scale.prefab using Guid(d0bf4db6668a3bd4eaa22b1694e2682a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6c1ca56e55c4805dd19b530264909303') in 0.0219027 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 27.718809 seconds.
+  path: Assets/Builders/DarkPlanksStairs.asset
+  artifactKey: Guid(5ba9c9d9411226641842b1209ae7dcae) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanksStairs.asset using Guid(5ba9c9d9411226641842b1209ae7dcae) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '024e05e44e8ae26f3e361795e68cd02d') in 0.00165 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 3436.369606 seconds.
+  path: Assets/Builders/DarkPlanksStairs.asset
+  artifactKey: Guid(5ba9c9d9411226641842b1209ae7dcae) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanksStairs.asset using Guid(5ba9c9d9411226641842b1209ae7dcae) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '72b68be7c24052f7130ce8dd5dfd06f7') in 0.0201805 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 29.020826 seconds.
+  path: Assets/DarkPlanksBlockSet.asset
+  artifactKey: Guid(908a3b988806741429c4bb6f84bf5fc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/DarkPlanksBlockSet.asset using Guid(908a3b988806741429c4bb6f84bf5fc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6eee2c24ed1968ef2352536bc8cb1af9') in 0.014521 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 77
+
+========================================================================
+Received Import Request.
+  Time since last request: 4.024858 seconds.
+  path: Assets/DarkPlanksBlockSet.asset
+  artifactKey: Guid(908a3b988806741429c4bb6f84bf5fc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/DarkPlanksBlockSet.asset using Guid(908a3b988806741429c4bb6f84bf5fc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'dc48d72b28515fe5a0f23f2ae0a85c10') in 0.0092052 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 80
+
+========================================================================
+Received Import Request.
+  Time since last request: 9364.226646 seconds.
+  path: Assets/WoodStack.fbx
+  artifactKey: Guid(252605ea3863adf4393cdb0d7d0e9e5b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/WoodStack.fbx using Guid(252605ea3863adf4393cdb0d7d0e9e5b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0ca854ff5e272cbd6f7cefdf6a8a47ce') in 0.0614362 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 179.576164 seconds.
+  path: Assets/DarkPlanksStacked1Block.fbx
+  artifactKey: Guid(252605ea3863adf4393cdb0d7d0e9e5b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/DarkPlanksStacked1Block.fbx using Guid(252605ea3863adf4393cdb0d7d0e9e5b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f8b442460474e53f083d8051550e5041') in 0.0218995 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 38.094112 seconds.
+  path: Assets/Prefabs/DarkPlanksStacked1Block .prefab
+  artifactKey: Guid(fa24b6c3fb5cd2748ab961afd4caffe4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/DarkPlanksStacked1Block .prefab using Guid(fa24b6c3fb5cd2748ab961afd4caffe4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd61bc31bcdcd9d7cace691cce4e2dfe2') in 0.0149415 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 15
+
+========================================================================
+Received Import Request.
+  Time since last request: 4200.508980 seconds.
+  path: Assets/Textures/Wooden_Stack_0821090700_texture.png
+  artifactKey: Guid(5607cca470fe55a4286cfee2819b45e1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Wooden_Stack_0821090700_texture.png using Guid(5607cca470fe55a4286cfee2819b45e1) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2fa57e1cce3bb1c998bc2cbb4b10bf2c') in 0.0192961 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 10.588611 seconds.
+  path: Assets/Materials/Wooden_Stack_0821090700_texture.mat
+  artifactKey: Guid(8801ea643cf4d974d822455aaa8dc89c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Wooden_Stack_0821090700_texture.mat using Guid(8801ea643cf4d974d822455aaa8dc89c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'db11710af5521c4cf80ad84fcffdf7a2') in 0.0186362 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 1919.927034 seconds.
+  path: Assets/Builders/DarkPlanksStairs 90.asset
+  artifactKey: Guid(0081745daa19d9743915eed1c32b1e4e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanksStairs 90.asset using Guid(0081745daa19d9743915eed1c32b1e4e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '42b7b283a49f09df37da67b1641fed30') in 0.0345855 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Builders/Ladder 270.asset
+  artifactKey: Guid(9eba2c228f6c3bf428b31165dde2b3a9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/Ladder 270.asset using Guid(9eba2c228f6c3bf428b31165dde2b3a9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '43d4580f6e31406a4bd0ac0975788f69') in 0.0301901 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000011 seconds.
+  path: Assets/Builders/DarkPlanksStairs 270.asset
+  artifactKey: Guid(99db5d0fc4122c040b84a7532022a281) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanksStairs 270.asset using Guid(99db5d0fc4122c040b84a7532022a281) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '3913d6fc4134bf484c3b9e73fae24275') in 0.0090657 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 16.570893 seconds.
+  path: Assets/Builders/Ladder
+  artifactKey: Guid(e8d894d11a5af324ca84f24be33f2ad3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/Ladder using Guid(e8d894d11a5af324ca84f24be33f2ad3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ab0ab5a252ece68f2b1c6f37d9142052') in 0.0005443 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 1558.299403 seconds.
+  path: Assets/Builders/StackedPlanks
+  artifactKey: Guid(02f2ddfec668f4543b338d3831eac994) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/StackedPlanks using Guid(02f2ddfec668f4543b338d3831eac994) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '162b3d374d84efdc3780c2f7b811135d') in 0.0009396 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 6.906964 seconds.
+  path: Assets/Builders/StackedPlanks/NewBuilder.asset
+  artifactKey: Guid(d08fc658d93d1bc43bc608223f6e5d98) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/StackedPlanks/NewBuilder.asset using Guid(d08fc658d93d1bc43bc608223f6e5d98) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7707661cf24fb55e07e45b7ca50fe53d') in 0.0012195 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 1531.243826 seconds.
+  path: Assets/Prefabs/DarkPlanks.prefab
+  artifactKey: Guid(8a049fb80205f87499617a067c89f474) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/DarkPlanks.prefab using Guid(8a049fb80205f87499617a067c89f474) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '01ca63d2ba6e38046b344f56436ae1c8') in 0.0318708 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 77.707782 seconds.
+  path: Assets/Prefabs/DarkPlanks.prefab
+  artifactKey: Guid(8a049fb80205f87499617a067c89f474) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/DarkPlanks.prefab using Guid(8a049fb80205f87499617a067c89f474) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'bd7c1a88164214c5a31df86b6eebb4b4') in 0.0075479 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.319933 seconds.
+  path: Assets/Prefabs/DarkPlanks.prefab
+  artifactKey: Guid(8a049fb80205f87499617a067c89f474) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/DarkPlanks.prefab using Guid(8a049fb80205f87499617a067c89f474) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '9f5437028e4c7e099a903424f97859d3') in 0.0067752 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 2358.054596 seconds.
+  path: Assets/Prefabs/DarkPlanks.prefab
+  artifactKey: Guid(8a049fb80205f87499617a067c89f474) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/DarkPlanks.prefab using Guid(8a049fb80205f87499617a067c89f474) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f50710890306e462d808466092fab943') in 0.0183248 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 6.196140 seconds.
+  path: Assets/Prefabs/CrossWall.prefab
+  artifactKey: Guid(2fbfb25d285e6f24bbfe03a57970bbbf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/CrossWall.prefab using Guid(2fbfb25d285e6f24bbfe03a57970bbbf) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7c99d39bfc1c632d24f885b528535ec8') in 0.0167072 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 4.121312 seconds.
+  path: Assets/Prefabs/CornerWall.prefab
+  artifactKey: Guid(e8850d2006d3bc048afe3586d3cc6664) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/CornerWall.prefab using Guid(e8850d2006d3bc048afe3586d3cc6664) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd794624b42ce08c65403fac00a742ff8') in 0.0119584 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 3.246862 seconds.
+  path: Assets/Prefabs/DarkPlanksStacked1Block .prefab
+  artifactKey: Guid(fa24b6c3fb5cd2748ab961afd4caffe4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/DarkPlanksStacked1Block .prefab using Guid(fa24b6c3fb5cd2748ab961afd4caffe4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f9352139047636908b9811aadb0b6d3a') in 0.0265248 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 15
+
+========================================================================
+Received Import Request.
+  Time since last request: 3.376642 seconds.
+  path: Assets/Prefabs/Ladder at scale.prefab
+  artifactKey: Guid(d0bf4db6668a3bd4eaa22b1694e2682a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Ladder at scale.prefab using Guid(d0bf4db6668a3bd4eaa22b1694e2682a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8badc4551e8d856393637ae18e85f19e') in 0.0204524 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 7.698602 seconds.
+  path: Assets/Prefabs/Slope.prefab
+  artifactKey: Guid(fe20e8fdefb51394fadcaded10ee8f40) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Slope.prefab using Guid(fe20e8fdefb51394fadcaded10ee8f40) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b6a04403e0ad69635cd83a54b394c051') in 0.0093503 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 2.609835 seconds.
+  path: Assets/Prefabs/Stairs.prefab
+  artifactKey: Guid(308ad1b4da908754ea26b39ad062f6fe) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Stairs.prefab using Guid(308ad1b4da908754ea26b39ad062f6fe) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7f2ee76cb122a7a6b8c2690064d42d72') in 0.0201224 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 17
+
+========================================================================
+Received Import Request.
+  Time since last request: 2.206032 seconds.
+  path: Assets/Prefabs/TWall.prefab
+  artifactKey: Guid(0eea02ed518717d49b5d6a4a282144de) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/TWall.prefab using Guid(0eea02ed518717d49b5d6a4a282144de) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '45e205b9e67ccf5cf90a22478df9c0d7') in 0.0095012 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 12
+
+========================================================================
+Received Import Request.
+  Time since last request: 2.217875 seconds.
+  path: Assets/Prefabs/Wall.prefab
+  artifactKey: Guid(81b5ef0667bdb8949add22b59d0e565a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Wall.prefab using Guid(81b5ef0667bdb8949add22b59d0e565a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '49f03a8a280290f3ee8eade75e684ee1') in 0.0158092 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 115.039580 seconds.
+  path: Assets/Builders/StackedPlanks/1Block.asset
+  artifactKey: Guid(d08fc658d93d1bc43bc608223f6e5d98) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/StackedPlanks/1Block.asset using Guid(d08fc658d93d1bc43bc608223f6e5d98) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd2b34d43665559052a41b985d7ab10e5') in 0.0014385 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 44.651299 seconds.
+  path: Assets/Prefabs/DarkPlanksStacked1Block .prefab
+  artifactKey: Guid(fa24b6c3fb5cd2748ab961afd4caffe4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/DarkPlanksStacked1Block .prefab using Guid(fa24b6c3fb5cd2748ab961afd4caffe4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0651a887b084ebde24d05690a98d9e4d') in 0.0166025 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 17
+
+========================================================================
+Received Import Request.
+  Time since last request: 8524.644553 seconds.
+  path: Assets/Scenes/DarkPlanks.unity
+  artifactKey: Guid(c9c44a6d0297aab4088759c35afbceba) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/DarkPlanks.unity using Guid(c9c44a6d0297aab4088759c35afbceba) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '608d7125a47b8090b24182074b2eda7c') in 0.0015598 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 1616.771559 seconds.
+  path: Assets/DarkPlanksBlockSet.asset
+  artifactKey: Guid(908a3b988806741429c4bb6f84bf5fc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/DarkPlanksBlockSet.asset using Guid(908a3b988806741429c4bb6f84bf5fc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '35efebae8972e3cb5c4bbee0857fe12b') in 0.0812775 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 80
+
+========================================================================
+Received Import Request.
+  Time since last request: 8.903208 seconds.
+  path: Assets/DarkPlanksBlockSet.asset
+  artifactKey: Guid(908a3b988806741429c4bb6f84bf5fc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/DarkPlanksBlockSet.asset using Guid(908a3b988806741429c4bb6f84bf5fc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1adb269d7039afdae8145975535fced8') in 0.0110777 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 80
+
+========================================================================
+Received Import Request.
+  Time since last request: 2215.645969 seconds.
+  path: Assets/DarkPlanksBlockSet.asset
+  artifactKey: Guid(908a3b988806741429c4bb6f84bf5fc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/DarkPlanksBlockSet.asset using Guid(908a3b988806741429c4bb6f84bf5fc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0afee48842ba29caab1894a2303f3575') in 0.0089309 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 80
+
+========================================================================
+Received Import Request.
+  Time since last request: 152.489453 seconds.
+  path: Assets/DarkPlanksBlockSet.asset
+  artifactKey: Guid(908a3b988806741429c4bb6f84bf5fc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/DarkPlanksBlockSet.asset using Guid(908a3b988806741429c4bb6f84bf5fc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'eb6c94281052eb896a3d5495ae00e15a') in 0.0098515 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 80
+
+========================================================================
+Received Import Request.
+  Time since last request: 194.188010 seconds.
+  path: Assets/DarkPlanksBlockSet.asset
+  artifactKey: Guid(908a3b988806741429c4bb6f84bf5fc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/DarkPlanksBlockSet.asset using Guid(908a3b988806741429c4bb6f84bf5fc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'baa85c7c259da231d814e94ddfd9df64') in 0.0077115 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 80
+
+========================================================================
+Received Import Request.
+  Time since last request: 3.746353 seconds.
+  path: Assets/DarkPlanksBlockSet.asset
+  artifactKey: Guid(908a3b988806741429c4bb6f84bf5fc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/DarkPlanksBlockSet.asset using Guid(908a3b988806741429c4bb6f84bf5fc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8e9b04a8a64ac8f69113ede14febd84e') in 0.0079082 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 80
+
+========================================================================
+Received Import Request.
+  Time since last request: 76.157529 seconds.
+  path: Assets/DarkPlanksBlockSet.asset
+  artifactKey: Guid(908a3b988806741429c4bb6f84bf5fc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/DarkPlanksBlockSet.asset using Guid(908a3b988806741429c4bb6f84bf5fc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2676633723a9e3a35dcab08aacfa6a37') in 0.007493 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 80
+
+========================================================================
+Received Import Request.
+  Time since last request: 42.104274 seconds.
+  path: Assets/Prefabs/DarkPlanksStacked1Block .prefab
+  artifactKey: Guid(fa24b6c3fb5cd2748ab961afd4caffe4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/DarkPlanksStacked1Block .prefab using Guid(fa24b6c3fb5cd2748ab961afd4caffe4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '72c561781841b03ed035c3a7e8f996a1') in 0.0271963 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 17
+
+========================================================================
+Received Import Request.
+  Time since last request: 15.523006 seconds.
+  path: Assets/DarkPlanksBlockSet.asset
+  artifactKey: Guid(908a3b988806741429c4bb6f84bf5fc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/DarkPlanksBlockSet.asset using Guid(908a3b988806741429c4bb6f84bf5fc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e82858c8803688cd0fab4473bd1a50fb') in 0.0063763 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 80
+
+========================================================================
+Received Import Request.
+  Time since last request: 6014.480337 seconds.
+  path: Assets/Materials/Wooden_Stack_0821090700_texture.mat
+  artifactKey: Guid(8801ea643cf4d974d822455aaa8dc89c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Wooden_Stack_0821090700_texture.mat using Guid(8801ea643cf4d974d822455aaa8dc89c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c1354ebb6d1b4eaaf902410febee9cf6') in 0.0302414 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.229836 seconds.
+  path: Assets/Builders/StackedPlanks/1Block.asset
+  artifactKey: Guid(d08fc658d93d1bc43bc608223f6e5d98) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/StackedPlanks/1Block.asset using Guid(d08fc658d93d1bc43bc608223f6e5d98) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c83ec60398254ee30c3fb43c57d7dc0b') in 0.0021645 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 4.590808 seconds.
+  path: Assets/EcoModKit/Materials
+  artifactKey: Guid(4b7a8b2345ecc4e49a4fda01e4d8115f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/EcoModKit/Materials using Guid(4b7a8b2345ecc4e49a4fda01e4d8115f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '905f6b928ff7739f5e314c85b76ac861') in 0.0009097 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 4383.970758 seconds.
+  path: Assets/DarkPlanksBlockSet.asset
+  artifactKey: Guid(908a3b988806741429c4bb6f84bf5fc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/DarkPlanksBlockSet.asset using Guid(908a3b988806741429c4bb6f84bf5fc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c99d7729f8cced1c3f343eb1a6ac516c') in 0.0138485 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 88
+
+========================================================================
+Received Import Request.
+  Time since last request: 7.910682 seconds.
+  path: Assets/DarkPlanksBlockSet.asset
+  artifactKey: Guid(908a3b988806741429c4bb6f84bf5fc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/DarkPlanksBlockSet.asset using Guid(908a3b988806741429c4bb6f84bf5fc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5919a17e044659bb689b20ac99a8bb5f') in 0.0078325 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 88
+
+========================================================================
+Received Import Request.
+  Time since last request: 9672.435785 seconds.
+  path: Assets/Builders/DarkPlanks.asset
+  artifactKey: Guid(3475a7409ebb56943bca1f7a38735051) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanks.asset using Guid(3475a7409ebb56943bca1f7a38735051) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0cebf0c5f819fafd1043f7c953bc0e23') in 0.0241739 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 290.736512 seconds.
+  path: Assets/Builders/DarkPlanks.asset
+  artifactKey: Guid(3475a7409ebb56943bca1f7a38735051) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanks.asset using Guid(3475a7409ebb56943bca1f7a38735051) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e2315e289368d2a3a1e460a54f7875a3') in 0.0031879 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 310.679233 seconds.
+  path: Assets/DarkPlanksBlockSet.asset
+  artifactKey: Guid(908a3b988806741429c4bb6f84bf5fc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/DarkPlanksBlockSet.asset using Guid(908a3b988806741429c4bb6f84bf5fc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '810e9c276f2698f30af66a70b11361b6') in 0.318434 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 89
+
+========================================================================
+Received Import Request.
+  Time since last request: 6485.675466 seconds.
+  path: Assets/DarkPlanksBlockSet.asset
+  artifactKey: Guid(908a3b988806741429c4bb6f84bf5fc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/DarkPlanksBlockSet.asset using Guid(908a3b988806741429c4bb6f84bf5fc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '66b8ef6efce9c8f2ef0040cc1305c30b') in 0.027712 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 89
+
+========================================================================
+Received Import Request.
+  Time since last request: 2782.779309 seconds.
+  path: Assets/Builders/DarkPlanks.asset
+  artifactKey: Guid(3475a7409ebb56943bca1f7a38735051) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanks.asset using Guid(3475a7409ebb56943bca1f7a38735051) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8825d5433ab3ecebe23df2b5f51d659e') in 0.0134239 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.017300 seconds.
+  path: Assets/Builders/DarkPlanksStairs 270.asset
+  artifactKey: Guid(99db5d0fc4122c040b84a7532022a281) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanksStairs 270.asset using Guid(99db5d0fc4122c040b84a7532022a281) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'fc1ddff76e3cc4983f8cde275cb9ef1a') in 0.0058399 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Builders/DarkPlanksStairs 180.asset
+  artifactKey: Guid(0fe38f05a96c7894fa09649a9a3214bd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanksStairs 180.asset using Guid(0fe38f05a96c7894fa09649a9a3214bd) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f9345efd9d2a49cfad3650b0bd3d2894') in 0.0027446 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Builders/DarkPlanksWall.asset
+  artifactKey: Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanksWall.asset using Guid(b19af2978aad24f4e947baeca8613aa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'eed6f374ba697d4f8fcc89f6c335bfa3') in 0.0047496 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 34
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Builders/DarkPlanksStairs 90.asset
+  artifactKey: Guid(0081745daa19d9743915eed1c32b1e4e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Builders/DarkPlanksStairs 90.asset using Guid(0081745daa19d9743915eed1c32b1e4e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'eef9226c25730c4e142eb81cdfad88ca') in 0.0027533 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0

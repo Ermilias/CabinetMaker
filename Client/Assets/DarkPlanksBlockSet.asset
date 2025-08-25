@@ -1,0 +1,573 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6bad84a2cfb63014f88243989c9d3ef2, type: 3}
+  m_Name: DarkPlanksBlockSet
+  m_EditorClassIdentifier: 
+  Blocks:
+  - Name: DarkPlanksCube
+    Builder: {fileID: 11400000, guid: 3475a7409ebb56943bca1f7a38735051, type: 2}
+    Material: {fileID: 2100000, guid: 09d6f6fab58989a48b1e0f79d7f4a45e, type: 2}
+    LODTexture: {fileID: 0}
+    OverrideMainMaterialTransparency: 0
+    Materials: []
+    OverrideSubMaterialsTransparency: 
+    MinimapColor: {r: 0.48235294, g: 0.26666668, b: 0.13333334, a: 1}
+    IsDiggable: 0
+    IsWater: 0
+    Solid: 1
+    WaterOccupancy: 0
+    WaterLoggable: 0
+    BuildCollider: 1
+    Rendered: 1
+    ShadowCastingMode: 1
+    Layer: Terrain
+    Category: Default
+    Tier: 4
+    BlendingPriority: 0
+    GenerateMeshCollider: 0
+    IsEmpty: 0
+    PrefabHeightOffset: -0.5
+    ActualHeight: 1
+    AudioCategory: Wood
+    MusicCategory: PlayerBlock
+    Effects: []
+    EffectNames: []
+    IsLadder: 0
+    IsSlope: 0
+    Editor: {fileID: 0}
+  - Name: DarkPlanksSlope
+    Builder: {fileID: 11400000, guid: c28e90aba6606724ebf26c6fab325e94, type: 2}
+    Material: {fileID: 2100000, guid: 09d6f6fab58989a48b1e0f79d7f4a45e, type: 2}
+    LODTexture: {fileID: 0}
+    OverrideMainMaterialTransparency: 0
+    Materials: []
+    OverrideSubMaterialsTransparency: 
+    MinimapColor: {r: 0.4811321, g: 0.2678788, b: 0.13389997, a: 1}
+    IsDiggable: 0
+    IsWater: 0
+    Solid: 1
+    WaterOccupancy: 0
+    WaterLoggable: 0
+    BuildCollider: 1
+    Rendered: 1
+    ShadowCastingMode: 1
+    Layer: Terrain
+    Category: Default
+    Tier: 4
+    BlendingPriority: 0
+    GenerateMeshCollider: 0
+    IsEmpty: 0
+    PrefabHeightOffset: -0.5
+    ActualHeight: 1
+    AudioCategory: 
+    MusicCategory: 
+    Effects: []
+    EffectNames: []
+    IsLadder: 0
+    IsSlope: 1
+    Editor: {fileID: 0}
+  - Name: DarkPlanksSlope90
+    Builder: {fileID: 11400000, guid: 2aea0c4ae35e7294082bf33c5b71ab49, type: 2}
+    Material: {fileID: 2100000, guid: 09d6f6fab58989a48b1e0f79d7f4a45e, type: 2}
+    LODTexture: {fileID: 0}
+    OverrideMainMaterialTransparency: 0
+    Materials: []
+    OverrideSubMaterialsTransparency: 
+    MinimapColor: {r: 0.4811321, g: 0.2678788, b: 0.13389997, a: 1}
+    IsDiggable: 0
+    IsWater: 0
+    Solid: 1
+    WaterOccupancy: 0
+    WaterLoggable: 0
+    BuildCollider: 1
+    Rendered: 1
+    ShadowCastingMode: 1
+    Layer: Terrain
+    Category: Default
+    Tier: 4
+    BlendingPriority: 0
+    GenerateMeshCollider: 0
+    IsEmpty: 0
+    PrefabHeightOffset: -0.5
+    ActualHeight: 1
+    AudioCategory: 
+    MusicCategory: 
+    Effects: []
+    EffectNames: []
+    IsLadder: 0
+    IsSlope: 1
+    Editor: {fileID: 0}
+  - Name: DarkPlanksSlope180
+    Builder: {fileID: 11400000, guid: 9f74cdea590c2c846b5d8a35d4ad06f2, type: 2}
+    Material: {fileID: 2100000, guid: 09d6f6fab58989a48b1e0f79d7f4a45e, type: 2}
+    LODTexture: {fileID: 0}
+    OverrideMainMaterialTransparency: 0
+    Materials: []
+    OverrideSubMaterialsTransparency: 
+    MinimapColor: {r: 0.4811321, g: 0.2678788, b: 0.13389997, a: 1}
+    IsDiggable: 0
+    IsWater: 0
+    Solid: 1
+    WaterOccupancy: 0
+    WaterLoggable: 0
+    BuildCollider: 1
+    Rendered: 1
+    ShadowCastingMode: 1
+    Layer: Terrain
+    Category: Default
+    Tier: 4
+    BlendingPriority: 0
+    GenerateMeshCollider: 0
+    IsEmpty: 0
+    PrefabHeightOffset: -0.5
+    ActualHeight: 1
+    AudioCategory: 
+    MusicCategory: 
+    Effects: []
+    EffectNames: []
+    IsLadder: 0
+    IsSlope: 1
+    Editor: {fileID: 0}
+  - Name: DarkPlanksSlope270
+    Builder: {fileID: 11400000, guid: 20e822b8f373a2540966ce71dd38ee8b, type: 2}
+    Material: {fileID: 2100000, guid: 09d6f6fab58989a48b1e0f79d7f4a45e, type: 2}
+    LODTexture: {fileID: 0}
+    OverrideMainMaterialTransparency: 0
+    Materials: []
+    OverrideSubMaterialsTransparency: 
+    MinimapColor: {r: 0.4811321, g: 0.2678788, b: 0.13389997, a: 1}
+    IsDiggable: 0
+    IsWater: 0
+    Solid: 1
+    WaterOccupancy: 0
+    WaterLoggable: 0
+    BuildCollider: 1
+    Rendered: 1
+    ShadowCastingMode: 1
+    Layer: Terrain
+    Category: Default
+    Tier: 4
+    BlendingPriority: 0
+    GenerateMeshCollider: 0
+    IsEmpty: 0
+    PrefabHeightOffset: -0.5
+    ActualHeight: 1
+    AudioCategory: 
+    MusicCategory: 
+    Effects: []
+    EffectNames: []
+    IsLadder: 0
+    IsSlope: 1
+    Editor: {fileID: 0}
+  - Name: DarkPlanksWall
+    Builder: {fileID: 11400000, guid: b19af2978aad24f4e947baeca8613aa3, type: 2}
+    Material: {fileID: 2100000, guid: 09d6f6fab58989a48b1e0f79d7f4a45e, type: 2}
+    LODTexture: {fileID: 0}
+    OverrideMainMaterialTransparency: 0
+    Materials: []
+    OverrideSubMaterialsTransparency: 
+    MinimapColor: {r: 0.48235294, g: 0.26666668, b: 0.13333334, a: 1}
+    IsDiggable: 0
+    IsWater: 0
+    Solid: 1
+    WaterOccupancy: 0
+    WaterLoggable: 0
+    BuildCollider: 1
+    Rendered: 1
+    ShadowCastingMode: 1
+    Layer: Terrain
+    Category: Building
+    Tier: 4
+    BlendingPriority: 0
+    GenerateMeshCollider: 0
+    IsEmpty: 0
+    PrefabHeightOffset: -0.5
+    ActualHeight: 1
+    AudioCategory: 
+    MusicCategory: 
+    Effects: []
+    EffectNames: []
+    IsLadder: 0
+    IsSlope: 0
+    Editor: {fileID: 0}
+  - Name: DarkPlanksStairs
+    Builder: {fileID: 11400000, guid: 5ba9c9d9411226641842b1209ae7dcae, type: 2}
+    Material: {fileID: 2100000, guid: 02e89ff400f664a41a2d744cdc45e4e6, type: 2}
+    LODTexture: {fileID: 0}
+    OverrideMainMaterialTransparency: 0
+    Materials: []
+    OverrideSubMaterialsTransparency: 
+    MinimapColor: {r: 0.48235294, g: 0.26666668, b: 0.13333334, a: 1}
+    IsDiggable: 0
+    IsWater: 0
+    Solid: 1
+    WaterOccupancy: 0
+    WaterLoggable: 0
+    BuildCollider: 1
+    Rendered: 1
+    ShadowCastingMode: 1
+    Layer: Terrain
+    Category: Default
+    Tier: 4
+    BlendingPriority: 0
+    GenerateMeshCollider: 0
+    IsEmpty: 0
+    PrefabHeightOffset: -0.5
+    ActualHeight: 1
+    AudioCategory: 
+    MusicCategory: 
+    Effects: []
+    EffectNames: []
+    IsLadder: 0
+    IsSlope: 0
+    Editor: {fileID: 0}
+  - Name: DarkPlanksStairs90
+    Builder: {fileID: 11400000, guid: 0081745daa19d9743915eed1c32b1e4e, type: 2}
+    Material: {fileID: 2100000, guid: 02e89ff400f664a41a2d744cdc45e4e6, type: 2}
+    LODTexture: {fileID: 0}
+    OverrideMainMaterialTransparency: 0
+    Materials: []
+    OverrideSubMaterialsTransparency: 
+    MinimapColor: {r: 0.48235294, g: 0.26666668, b: 0.13333334, a: 1}
+    IsDiggable: 0
+    IsWater: 0
+    Solid: 1
+    WaterOccupancy: 0
+    WaterLoggable: 0
+    BuildCollider: 1
+    Rendered: 1
+    ShadowCastingMode: 1
+    Layer: Terrain
+    Category: Default
+    Tier: 4
+    BlendingPriority: 0
+    GenerateMeshCollider: 0
+    IsEmpty: 0
+    PrefabHeightOffset: -0.5
+    ActualHeight: 1
+    AudioCategory: 
+    MusicCategory: 
+    Effects: []
+    EffectNames: []
+    IsLadder: 0
+    IsSlope: 0
+    Editor: {fileID: 0}
+  - Name: DarkPlanksStairs180
+    Builder: {fileID: 11400000, guid: 0fe38f05a96c7894fa09649a9a3214bd, type: 2}
+    Material: {fileID: 2100000, guid: 02e89ff400f664a41a2d744cdc45e4e6, type: 2}
+    LODTexture: {fileID: 0}
+    OverrideMainMaterialTransparency: 0
+    Materials: []
+    OverrideSubMaterialsTransparency: 
+    MinimapColor: {r: 0.48235294, g: 0.26666668, b: 0.13333334, a: 1}
+    IsDiggable: 0
+    IsWater: 0
+    Solid: 1
+    WaterOccupancy: 0
+    WaterLoggable: 0
+    BuildCollider: 1
+    Rendered: 1
+    ShadowCastingMode: 1
+    Layer: Terrain
+    Category: Default
+    Tier: 4
+    BlendingPriority: 0
+    GenerateMeshCollider: 0
+    IsEmpty: 0
+    PrefabHeightOffset: -0.5
+    ActualHeight: 1
+    AudioCategory: 
+    MusicCategory: 
+    Effects: []
+    EffectNames: []
+    IsLadder: 0
+    IsSlope: 0
+    Editor: {fileID: 0}
+  - Name: DarkPlanksStairs270
+    Builder: {fileID: 11400000, guid: 99db5d0fc4122c040b84a7532022a281, type: 2}
+    Material: {fileID: 2100000, guid: 02e89ff400f664a41a2d744cdc45e4e6, type: 2}
+    LODTexture: {fileID: 0}
+    OverrideMainMaterialTransparency: 0
+    Materials: []
+    OverrideSubMaterialsTransparency: 
+    MinimapColor: {r: 0.48235294, g: 0.26666668, b: 0.13333334, a: 1}
+    IsDiggable: 0
+    IsWater: 0
+    Solid: 1
+    WaterOccupancy: 0
+    WaterLoggable: 0
+    BuildCollider: 1
+    Rendered: 1
+    ShadowCastingMode: 1
+    Layer: Terrain
+    Category: Default
+    Tier: 4
+    BlendingPriority: 0
+    GenerateMeshCollider: 0
+    IsEmpty: 0
+    PrefabHeightOffset: -0.5
+    ActualHeight: 1
+    AudioCategory: 
+    MusicCategory: 
+    Effects: []
+    EffectNames: []
+    IsLadder: 0
+    IsSlope: 0
+    Editor: {fileID: 0}
+  - Name: DarkPlanksLadder
+    Builder: {fileID: 11400000, guid: d97efcc1abbacf04483fef4ab3ede930, type: 2}
+    Material: {fileID: 2100000, guid: f102d49ae38443e4fac4090066dea694, type: 2}
+    LODTexture: {fileID: 0}
+    OverrideMainMaterialTransparency: 0
+    Materials: []
+    OverrideSubMaterialsTransparency: 
+    MinimapColor: {r: 0.48235294, g: 0.26666668, b: 0.13333334, a: 1}
+    IsDiggable: 0
+    IsWater: 0
+    Solid: 1
+    WaterOccupancy: 0
+    WaterLoggable: 0
+    BuildCollider: 1
+    Rendered: 1
+    ShadowCastingMode: 1
+    Layer: Terrain
+    Category: Default
+    Tier: 4
+    BlendingPriority: 0
+    GenerateMeshCollider: 0
+    IsEmpty: 0
+    PrefabHeightOffset: -0.5
+    ActualHeight: 1
+    AudioCategory: 
+    MusicCategory: 
+    Effects: []
+    EffectNames: []
+    IsLadder: 1
+    IsSlope: 0
+    Editor: {fileID: 0}
+  - Name: DarkPlanksLadder90
+    Builder: {fileID: 11400000, guid: 5bc4be88b7752ac4c880074b7047a2bc, type: 2}
+    Material: {fileID: 2100000, guid: f102d49ae38443e4fac4090066dea694, type: 2}
+    LODTexture: {fileID: 0}
+    OverrideMainMaterialTransparency: 0
+    Materials: []
+    OverrideSubMaterialsTransparency: 
+    MinimapColor: {r: 0.48235294, g: 0.26666668, b: 0.13333334, a: 1}
+    IsDiggable: 0
+    IsWater: 0
+    Solid: 1
+    WaterOccupancy: 0
+    WaterLoggable: 0
+    BuildCollider: 1
+    Rendered: 1
+    ShadowCastingMode: 1
+    Layer: Terrain
+    Category: Default
+    Tier: 4
+    BlendingPriority: 0
+    GenerateMeshCollider: 0
+    IsEmpty: 0
+    PrefabHeightOffset: -0.5
+    ActualHeight: 1
+    AudioCategory: 
+    MusicCategory: 
+    Effects: []
+    EffectNames: []
+    IsLadder: 1
+    IsSlope: 0
+    Editor: {fileID: 0}
+  - Name: DarkPlanksLadder180
+    Builder: {fileID: 11400000, guid: feb6ff62cbfc81f4caba2d639492ebb7, type: 2}
+    Material: {fileID: 2100000, guid: f102d49ae38443e4fac4090066dea694, type: 2}
+    LODTexture: {fileID: 0}
+    OverrideMainMaterialTransparency: 0
+    Materials: []
+    OverrideSubMaterialsTransparency: 
+    MinimapColor: {r: 0.48235294, g: 0.26666668, b: 0.13333334, a: 1}
+    IsDiggable: 0
+    IsWater: 0
+    Solid: 1
+    WaterOccupancy: 0
+    WaterLoggable: 0
+    BuildCollider: 1
+    Rendered: 1
+    ShadowCastingMode: 1
+    Layer: Terrain
+    Category: Default
+    Tier: 4
+    BlendingPriority: 0
+    GenerateMeshCollider: 0
+    IsEmpty: 0
+    PrefabHeightOffset: -0.5
+    ActualHeight: 1
+    AudioCategory: 
+    MusicCategory: 
+    Effects: []
+    EffectNames: []
+    IsLadder: 1
+    IsSlope: 0
+    Editor: {fileID: 0}
+  - Name: DarkPlanksLadder270
+    Builder: {fileID: 11400000, guid: 9eba2c228f6c3bf428b31165dde2b3a9, type: 2}
+    Material: {fileID: 2100000, guid: f102d49ae38443e4fac4090066dea694, type: 2}
+    LODTexture: {fileID: 0}
+    OverrideMainMaterialTransparency: 0
+    Materials: []
+    OverrideSubMaterialsTransparency: 
+    MinimapColor: {r: 0.48235294, g: 0.26666668, b: 0.13333334, a: 1}
+    IsDiggable: 0
+    IsWater: 0
+    Solid: 1
+    WaterOccupancy: 0
+    WaterLoggable: 0
+    BuildCollider: 1
+    Rendered: 1
+    ShadowCastingMode: 1
+    Layer: Terrain
+    Category: Default
+    Tier: 4
+    BlendingPriority: 0
+    GenerateMeshCollider: 0
+    IsEmpty: 0
+    PrefabHeightOffset: -0.5
+    ActualHeight: 1
+    AudioCategory: 
+    MusicCategory: 
+    Effects: []
+    EffectNames: []
+    IsLadder: 1
+    IsSlope: 0
+    Editor: {fileID: 0}
+  - Name: DarkPlanksStacked1Block
+    Builder: {fileID: 11400000, guid: d08fc658d93d1bc43bc608223f6e5d98, type: 2}
+    Material: {fileID: 2100000, guid: 8801ea643cf4d974d822455aaa8dc89c, type: 2}
+    LODTexture: {fileID: 0}
+    OverrideMainMaterialTransparency: 0
+    Materials: []
+    OverrideSubMaterialsTransparency: 
+    MinimapColor: {r: 0, g: 1, b: 0, a: 1}
+    IsDiggable: 0
+    IsWater: 0
+    Solid: 1
+    WaterOccupancy: 0
+    WaterLoggable: 0
+    BuildCollider: 1
+    Rendered: 1
+    ShadowCastingMode: 1
+    Layer: Terrain
+    Category: Default
+    Tier: 4
+    BlendingPriority: 0
+    GenerateMeshCollider: 0
+    IsEmpty: 0
+    PrefabHeightOffset: -0.5
+    ActualHeight: 1
+    AudioCategory: 
+    MusicCategory: 
+    Effects: []
+    EffectNames: []
+    IsLadder: 0
+    IsSlope: 0
+    Editor: {fileID: 0}
+  - Name: DarkPlanksStacked2Block
+    Builder: {fileID: 11400000, guid: d08fc658d93d1bc43bc608223f6e5d98, type: 2}
+    Material: {fileID: 2100000, guid: 8801ea643cf4d974d822455aaa8dc89c, type: 2}
+    LODTexture: {fileID: 0}
+    OverrideMainMaterialTransparency: 0
+    Materials: []
+    OverrideSubMaterialsTransparency: 
+    MinimapColor: {r: 0, g: 1, b: 0, a: 1}
+    IsDiggable: 0
+    IsWater: 0
+    Solid: 1
+    WaterOccupancy: 0
+    WaterLoggable: 0
+    BuildCollider: 1
+    Rendered: 1
+    ShadowCastingMode: 1
+    Layer: Terrain
+    Category: Default
+    Tier: 4
+    BlendingPriority: 0
+    GenerateMeshCollider: 0
+    IsEmpty: 0
+    PrefabHeightOffset: -0.5
+    ActualHeight: 1
+    AudioCategory: 
+    MusicCategory: 
+    Effects: []
+    EffectNames: []
+    IsLadder: 0
+    IsSlope: 0
+    Editor: {fileID: 0}
+  - Name: DarkPlanksStacked3Block
+    Builder: {fileID: 11400000, guid: d08fc658d93d1bc43bc608223f6e5d98, type: 2}
+    Material: {fileID: 2100000, guid: 8801ea643cf4d974d822455aaa8dc89c, type: 2}
+    LODTexture: {fileID: 0}
+    OverrideMainMaterialTransparency: 0
+    Materials: []
+    OverrideSubMaterialsTransparency: 
+    MinimapColor: {r: 0, g: 1, b: 0, a: 1}
+    IsDiggable: 0
+    IsWater: 0
+    Solid: 1
+    WaterOccupancy: 0
+    WaterLoggable: 0
+    BuildCollider: 1
+    Rendered: 1
+    ShadowCastingMode: 1
+    Layer: Terrain
+    Category: Default
+    Tier: 4
+    BlendingPriority: 0
+    GenerateMeshCollider: 0
+    IsEmpty: 0
+    PrefabHeightOffset: -0.5
+    ActualHeight: 1
+    AudioCategory: 
+    MusicCategory: 
+    Effects: []
+    EffectNames: []
+    IsLadder: 0
+    IsSlope: 0
+    Editor: {fileID: 0}
+  - Name: DarkPlanksStacked4Block
+    Builder: {fileID: 11400000, guid: d08fc658d93d1bc43bc608223f6e5d98, type: 2}
+    Material: {fileID: 2100000, guid: 8801ea643cf4d974d822455aaa8dc89c, type: 2}
+    LODTexture: {fileID: 0}
+    OverrideMainMaterialTransparency: 0
+    Materials: []
+    OverrideSubMaterialsTransparency: 
+    MinimapColor: {r: 0, g: 1, b: 0, a: 1}
+    IsDiggable: 0
+    IsWater: 0
+    Solid: 1
+    WaterOccupancy: 0
+    WaterLoggable: 0
+    BuildCollider: 1
+    Rendered: 1
+    ShadowCastingMode: 1
+    Layer: Terrain
+    Category: Default
+    Tier: 4
+    BlendingPriority: 0
+    GenerateMeshCollider: 0
+    IsEmpty: 0
+    PrefabHeightOffset: -0.5
+    ActualHeight: 1
+    AudioCategory: 
+    MusicCategory: 
+    Effects: []
+    EffectNames: []
+    IsLadder: 0
+    IsSlope: 0
+    Editor: {fileID: 0}
